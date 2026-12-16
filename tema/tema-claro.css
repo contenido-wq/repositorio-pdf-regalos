@@ -1,0 +1,82 @@
+/* Tema claro para los PDF regalo de Jhei: fondo crema, texto casi negro, acentos naranja.
+   Se carga DESPUÉS de jhei.css (la plantilla negra de la skill) y solo sobrescribe colores. */
+:root {
+  --bg: #FAF7F2;
+  --card-dark: #FFFFFF;
+  --line-dark: #E9E2D9;
+  --paper: #FFFFFF;
+  --ink: #141210;
+  --text: #141210;
+  --muted: #6B645E;
+  --o1: #C2570C;
+  --o2: #FF7A1A;
+  --em: #E8630A;
+}
+
+html, body { background: var(--bg); color: var(--text); }
+b, strong { color: #000; }
+.ph { color: var(--o1); }
+
+.page.glow::before { background: radial-gradient(closest-side, rgba(255,122,26,.12), transparent); }
+.kicker { color: #8A827B; }
+.kicker.dot::before { box-shadow: 0 0 8px 1px rgba(255,122,26,.45); }
+.em, .cover-title .line2, .hero .it, .ftitle .it { color: var(--em); }
+
+/* Portada */
+.author .meta { color: var(--muted); }
+.avatar { box-shadow: 0 0 0 3px rgba(255,122,26,.15); }
+.hero { border: 1px solid #F1D9C4;
+  background: radial-gradient(120% 70% at 85% 60%, rgba(255,122,26,.22), transparent 60%), #FFF6EE; }
+.hero .tag { color: #7A6F66; }
+.hero .pre { color: #3A342F; }
+.hero .side { color: #141210; }
+.shot { border-color: #E6DCD2; }
+.shot.before img { filter: grayscale(1) contrast(.9) brightness(.92); }
+.shot.after { box-shadow: 0 10px 40px rgba(255,122,26,.30); }
+.shot .label { background: rgba(255,255,255,.92); color: #141210; border-color: #E6DCD2; }
+.arrow { border-top-color: rgba(232,99,10,.7); }
+.pill { background: #141210; color: #fff; }
+.pill.orange { background: var(--o2); color: #1A0A00; }
+
+/* Listas */
+.numbered li { color: #2B2622; }
+.checklist li { color: #2F2A26; }
+.checklist li::before { border-color: #C9BFB5; background: #fff; }
+
+/* Tarjetas de prompt: blancas con borde, para que resalten sobre el crema */
+.card.paper { border: 1px solid var(--line-dark); box-shadow: 0 6px 24px rgba(60,40,20,.06); }
+.card .head { background: #FBF6F0; border-bottom-color: var(--line-dark); }
+.chip { background: #141210; color: #fff; }
+.card pre { color: #141210; }
+
+/* Listo cuando / Si te atascas */
+.note.paper { background: #FFFFFF; border: 1px solid var(--line-dark); color: #2B2622; }
+.note.dark { background: #FFF3E8; border: 1px solid #F6D3B5; color: #3A322C; }
+.note.dark .lbl { color: #D9580A; }
+
+/* Tabla */
+.table { background: #FFFFFF; }
+.table .row.th { color: #8A827B; }
+.table .say { color: #141210; }
+.table .what { color: #3A342F; }
+
+/* Notas para copiar */
+.snip { background: #FFFFFF; color: #2B2622; }
+
+/* Pie y CTA */
+.footer .credit { color: #9A928B; }
+.cta { background: radial-gradient(120% 120% at 100% 0%, rgba(255,122,26,.20), transparent 55%), #FFFFFF; border-color: #F6D3B5; }
+.cta .p { color: #4A433D; }
+.cmds-head { background: #FBF6F0; }
+.cmd { border-top-color: #F0EAE3; }
+.cmd .d { color: #2F2A26; }
+
+/* Hoja final */
+.page.final { background: radial-gradient(90% 40% at 50% 62%, rgba(255,122,26,.14), transparent 70%), var(--bg); }
+.fphoto .fade { background: linear-gradient(180deg, rgba(250,247,242,0) 50%, rgba(250,247,242,.8) 82%, #FAF7F2 100%); }
+.fbadge { color: #1A0A00; box-shadow: 0 6px 24px rgba(255,122,26,.45); }
+.ftext { color: #4A433D; }
+.fb { background: #FFFFFF; color: #2B2622; }
+.fprice .amt { color: #141210; }
+.bigbtn { color: #1A0A00; box-shadow: 0 0 0 4px rgba(255,122,26,.18), 0 14px 36px rgba(255,106,15,.35); }
+.fnote { color: #8A827B; }
