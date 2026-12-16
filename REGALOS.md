@@ -22,4 +22,4 @@ Cada PDF regalo lleva un número consecutivo. El siguiente regalo es el **#15**.
 | 11 | Repos de Video con Claude | 2026-12-02 | [Repos_Video_Claude_Jhei.pdf](https://drive.google.com/file/d/1RPy966fL3TCPGUNUo4p-XTPXTEz03EUG/view) |
 | 12 | Clientes que Vuelven | 2026-12-08 | [Clientes_Que_Vuelven_Jhei.pdf](https://drive.google.com/file/d/1Jx9MikFxfmdl91yVTEHauyLO1Lo2fZ3Q/view) |
 | 13 | Fórmula Viral en 8 Pasos | 2026-12-12 | [Formula_Viral_8_Pasos_Jhei_animado.pdf](https://drive.google.com/file/d/1ic8vUrNORs2Dl81R-BAHLTtflRJhCHbZ/view) |
-| 14 | Tu Editor de Video con Claude Code | 2026-12-16 | [14_Editor_de_Video_Claude_Code_Jhei.pdf](https://drive.google.com/file/d/1sc1OpSWmcgYaoqp6b7lWZjPWujVtfOds/view) |
+| 14 | Tu Editor de Video con Claude Code | 2026-12-16 | [14_Editor_de_Video_Claude_Code_Jhei.pdf](https://drive.google.com/file/d/1uAw0rrGDdij2IY4Ho_2gf5tYeHJzWexO/view) |
