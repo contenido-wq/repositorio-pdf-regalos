@@ -1,0 +1,160 @@
+{
+  "title": "Tu Editor de Video con Claude Code",
+  "photo": "jhei.jpg",
+  "link": "https://jheitrujillo.com/pv-bio-ig/?utm_source=pdf&utm_medium=lead_magnet&utm_campaign=editor-video-claude-code",
+  "pages": [
+    {
+      "type": "cover",
+      "kicker": "Kit gratis · @jheitrujillob",
+      "title": "Tu Editor de Video",
+      "title_italic": "que aprende tu estilo",
+      "subtitle": "Configura **Claude Code** en tu propio computador para que corte tus videos, les ponga **b-roll y subtítulos** y edite cada vez más parecido a ti. Son **3 prompts** y todas las herramientas son gratis.",
+      "hero": {
+        "tag": "Claude Code / Editor de video",
+        "pre": "Le pasé a Claude un video en bruto.",
+        "big": "Me devolvió el",
+        "italic": "storyboard editado.",
+        "side": ["Cortes, b-roll y subtítulos.", "Yo solo apruebo."],
+        "before": "Antes · Bruto",
+        "after": "Después · Claude",
+        "arrow": "3 prompts",
+        "button": "Mira los 3 prompts →"
+      },
+      "blocks": [
+        {"type": "numbered", "items": [
+          "**Prompt 1:** Claude instala solito las herramientas y arma tu carpeta de edición.",
+          "**Prompt 2:** le pasas tus referencias y Claude crea **tu propio skill** de edición.",
+          "**Prompt 3:** subes tu video en bruto y apruebas o rechazas cada parte del storyboard."
+        ]}
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Antes de empezar",
+      "title": "Ten esto ==listo primero.==",
+      "blocks": [
+        {"type": "checklist", "items": [
+          "**Claude Code instalado** en tu computador (app de escritorio de Claude o terminal) con un plan **Pro o Max**. Esto no funciona en el chat normal de claude.ai porque necesita instalar programas en tu equipo.",
+          "Un computador **Mac o Windows** con al menos **10 GB libres**. Los videos y las herramientas ocupan espacio.",
+          "Entre **3 y 5 videos de referencia**: tus últimos reels bien editados o los de un creador cuyo estilo te guste. Pueden ser archivos o links.",
+          "Un **video en bruto** grabado en vertical, para probar el prompt 3.",
+          "Haz todo el proceso en **la misma carpeta**. Ahí vive tu editor y ahí guarda lo que aprende de ti."
+        ]}
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Paso 0 · La carpeta",
+      "title": "Crea tu ==estudio de edición.==",
+      "lede": "Tu editor vive en una carpeta de tu computador. Todo queda ahí: tus herramientas, tu estilo y tus videos.",
+      "blocks": [
+        {"type": "numbered", "items": [
+          "En Documentos crea una carpeta llamada **Editor de video**.",
+          "Abre **Claude Code** y elige esa carpeta como carpeta de trabajo. En la app de escritorio, selecciónala al abrir una sesión. En la terminal, entra a la carpeta y escribe **claude**.",
+          "Pega el **prompt 1** de la página siguiente. Cuando Claude te pida permiso para instalar algo, apruébalo."
+        ]},
+        {"type": "tip", "label": "Así queda", "text": "**Editor de video /** Referencias · Mi estilo · Videos en bruto · Storyboards · Exportados. Claude crea estas subcarpetas en el prompt 1."}
+      ]
+    },
+    {
+      "type": "content", "dot": true,
+      "kicker": "Prompt 1 de 3 · Instala las herramientas",
+      "title": "Claude solito ==instala todo.==",
+      "lede": "Le das una sola instrucción y Claude revisa tu computador, instala lo que falta, arma las carpetas y hace una prueba. Todo es gratis y de código abierto.",
+      "blocks": [
+        {"type": "table", "cols": ["Herramienta", "Precio", "Para qué sirve"], "rows": [
+          ["FFmpeg", "Gratis", "Cortes, unir clips y exportar"],
+          ["Whisper", "Gratis", "Transcribir palabra por palabra para los subtítulos"],
+          ["yt-dlp", "Gratis", "Descargar tus referencias desde un link"],
+          ["HyperFrames", "Gratis", "Gráficos y textos animados"]
+        ]},
+        {"type": "prompt", "chip": "Prompt 1", "label": "Instala las herramientas", "code": "Convierte esta carpeta en mi estudio de edición de video. Trabaja paso a paso y, antes de instalar cada cosa, dime en una línea para qué sirve.\n\n1. Revisa mi sistema operativo e instala lo que falte con el gestor de paquetes de mi sistema (Homebrew en Mac, winget en Windows):\n- Python 3 y Node.js, si no los tengo.\n- FFmpeg: cortes, unión de clips y exportación.\n- Whisper (faster-whisper en Python): transcripción palabra por palabra para los subtítulos.\n- yt-dlp: para descargar mis videos de referencia desde un link.\n- HyperFrames: gráficos y textos animados en HTML. Instálalo con: npx skills add heygen-com/hyperframes\n\n2. Crea esta estructura de carpetas:\n- Referencias/ → videos editados que me gustan\n- Mi estilo/ → mi guía de estilo de edición\n- Videos en bruto/ → mis grabaciones sin editar\n- Storyboards/ → los planes de edición para aprobar\n- Exportados/ → los videos terminados\n\n3. Haz una prueba: crea un video vertical de 3 segundos con un texto animado, expórtalo en Exportados/ y confirma que se reproduce.\n\n4. Al final muéstrame una tabla con cada herramienta, su versión y si quedó OK.\n\nUsa solo herramientas gratuitas. Si una instalación falla, intenta otra forma antes de preguntarme."}
+      ]
+    },
+    {
+      "type": "content", "dot": true,
+      "kicker": "Prompt 1 de 3 · Verifica",
+      "title": "¿Quedó ==bien instalado?==",
+      "blocks": [
+        {"type": "done", "text": "Ves la tabla con las 4 herramientas en **OK**, las 5 carpetas creadas y un video de prueba de 3 segundos en **Exportados**."},
+        {"type": "tip", "text": "Si una herramienta falla, pega el error en el chat y escribe: **\"Arregla este error y vuelve a probar\"**. En Windows, si **winget** no aparece, pídele a Claude que instale primero el **App Installer** de Microsoft. Si HyperFrames falla, revisa que Node.js haya quedado instalado."}
+      ]
+    },
+    {
+      "type": "content", "dot": true,
+      "kicker": "Prompt 2 de 3 · Aprende tu estilo",
+      "title": "Pásale ==tus referencias.==",
+      "lede": "Mete en la carpeta Referencias tus últimos videos editados o los de un creador que te guste, o pega sus links. Claude los estudia uno por uno y convierte tu estilo en un skill que va a usar cada vez que edite.",
+      "blocks": [
+        {"type": "prompt", "chip": "Prompt 2", "label": "Aprende mi estilo", "code": "Estudia cómo quiero que queden editados mis videos. Mis referencias están en la carpeta Referencias/.\n[Si son links, pégalos aquí y descárgalos con yt-dlp en Referencias/]\n\nAnaliza cada video y anota:\n- Ritmo: cada cuántos segundos hay un corte, si quita silencios y respiraciones, cómo arranca el gancho de los primeros 3 segundos.\n- Subtítulos: fuente, tamaño, color, posición, cuántas palabras salen a la vez, cómo se resalta la palabra clave y cómo entran.\n- B-roll: cuándo aparece, cuánto dura y de qué tipo es (grabación de pantalla, imagen, texto grande o gráfico animado).\n- Zooms y movimientos: cuándo pasan y de cuánto son.\n- Sonido: música, efectos (whoosh, impactos) y volumen de la voz.\n- Formato: resolución, duración típica y cómo cierra el video.\n\nNo adivines: extrae fotogramas con FFmpeg y transcribe con Whisper para medir cada cosa.\n\nCon eso crea un skill llamado \"mi-estilo-de-edicion\" en .claude/skills/mi-estilo-de-edicion/SKILL.md y guarda una copia en Mi estilo/. Escribe reglas concretas y medibles, por ejemplo: \"subtítulos de máximo 3 palabras, palabra clave en amarillo #FFD600, un corte cada 2 a 3 segundos\". Incluye una sección \"Lo que nunca hago\".\n\nAntes de guardar, muéstrame el estilo resumido en 10 líneas y espera mi OK."}
+      ]
+    },
+    {
+      "type": "content", "dot": true,
+      "kicker": "Prompt 2 de 3 · Verifica",
+      "title": "Tu estilo, ==en un archivo.==",
+      "blocks": [
+        {"type": "done", "text": "Leíste el resumen de 10 líneas, corregiste lo que no era tuyo y existe el archivo **.claude/skills/mi-estilo-de-edicion/SKILL.md**. Ese archivo es tu editor."},
+        {"type": "tip", "label": "Tu sello", "text": "Mezcla referencias: **2 videos tuyos** para tu voz y tu ritmo, y **2 de un creador** que admires para el estilo visual. Si después quieres cambiar de estilo, solo cambias las referencias y vuelves a correr este prompt."}
+      ]
+    },
+    {
+      "type": "content", "dot": true,
+      "kicker": "Prompt 3 de 3 · Edita tu video",
+      "title": "Sube tu video ==en bruto.==",
+      "lede": "Pon tu grabación en la carpeta Videos en bruto o sácala de la galería del celular. Claude te devuelve un storyboard con cortes, b-roll y subtítulos, y tú solo apruebas o rechazas cada parte.",
+      "blocks": [
+        {"type": "prompt", "chip": "Prompt 3", "label": "Edita mi video", "code": "Edita el video Videos en bruto/[nombre-del-video.mp4] con mi skill mi-estilo-de-edicion.\n\n1. Transcribe el video palabra por palabra con Whisper.\n2. Encuentra los silencios, las tomas repetidas y los errores, y córtalos. Si repetí una frase, quédate con la mejor toma.\n3. Arma un storyboard en Storyboards/ como una página HTML que pueda abrir en el navegador. Divídelo por partes y en cada una muéstrame:\n- el tiempo (por ejemplo, de 00:00 a 00:04),\n- lo que digo,\n- lo que va en pantalla: subtítulo, b-roll o gráfico,\n- un fotograma de muestra.\n4. Espera a que yo apruebe o rechace cada parte. Si rechazo una, propón otra opción solo para esa parte.\n5. Cuando todo esté aprobado, renderiza el video final en Exportados/ en 1080x1920, 30 fps, MP4 H.264.\n\nSi necesitas un b-roll que no está en la carpeta, hazlo con un gráfico animado de HyperFrames o pídemelo. No inventes imágenes de personas."},
+        {"type": "done", "text": "Tienes el storyboard aprobado parte por parte y el video final en **Exportados**, en vertical, listo para subir."}
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "El secreto · Entrénalo",
+      "title": "Cada video sale ==mejor que el anterior.==",
+      "lede": "Lo que apruebas y lo que rechazas es feedback. Si al final de cada video le pides a Claude que lo guarde en tu skill, el próximo sale más parecido a ti.",
+      "blocks": [
+        {"type": "prompt", "chip": "Al final", "accent": true, "label": "Guarda lo que aprendiste", "code": "Antes de cerrar, revisa lo que te aprobé y lo que te rechacé en este video. Actualiza mi skill mi-estilo-de-edicion con lo que aprendiste: agrega las reglas nuevas, corrige las que contradije y anota la fecha del cambio. Muéstrame en 5 líneas qué cambió."},
+        {"type": "snips", "items": [
+          "El gancho está lento. Corta los primeros 0.5 segundos y pon la primera frase en texto grande.",
+          "Este b-roll tapa mi cara. Ponlo arriba o déjalo solo 1 segundo.",
+          "Hay demasiadas palabras en pantalla. Máximo 3 a la vez.",
+          "El subtítulo de [palabra] entra tarde. Adelántalo 3 cuadros.",
+          "Usa los colores de mi marca: [códigos hex]. Deja todo lo demás igual.",
+          "Vuelve a renderizar solo de 00:04 a 00:09. El resto está aprobado."
+        ]}
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Antes de publicar",
+      "title": "Revísalo ==en tu celular.==",
+      "blocks": [
+        {"type": "checklist", "items": [
+          "Míralo dos veces en el celular, primero **con sonido** y después **sin sonido**. En los dos casos se tiene que entender.",
+          "Revisa que ningún subtítulo quede **debajo de los botones** de Instagram o TikTok ni de la descripción.",
+          "Los primeros **3 segundos** tienen que decir de qué va el video. Si no, pídele a Claude un gancho más directo.",
+          "Elige como portada un fotograma con **una frase grande** en pantalla."
+        ]},
+        {"type": "tip", "text": "¿Whisper va muy lento? Pídele a Claude que use el modelo **small** en lugar del grande. ¿El video pesa mucho? Expórtalo a **1080p** antes de meterlo en Videos en bruto."}
+      ]
+    },
+    {
+      "type": "final",
+      "kicker": "Taller en vivo · Método V3",
+      "title": "Ahora convierte tus vistas",
+      "title_italic": "en ventas con IA.",
+      "text": "Editar más rápido es el primer paso. En mi taller en vivo te enseño el **Método V3**: contenido viral, una comunidad de fans y un sistema con IA que convierte seguidores en clientes. Incluso si hoy nadie te ve en redes.",
+      "bullets": [
+        "**3 clases prácticas en vivo** creando tus primeros videos",
+        "**Skills de Claude** hechas por mí: ideas, guiones y ventas",
+        "**Comunidad privada** con grabaciones y soporte",
+        "**Ebook + bonos:** 50 ideas, guiones PEST y más"
+      ],
+      "price": "$9,97 USD",
+      "price_note": "Pago 100% seguro en la moneda de tu país",
+      "button": "¡Quiero mi cupo ahora! →",
+      "note": "Toca el botón · Cupos limitados en vivo"
+    }
+  ]
+}
