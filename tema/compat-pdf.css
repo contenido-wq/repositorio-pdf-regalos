@@ -1,0 +1,36 @@
+/* Compatibilidad con visores de PDF (iPhone, Mac Preview, Safari, Adobe, Chrome).
+   Chromium convierte las sombras difuminadas y los degradados con transparencia en capas con
+   máscara. El visor de Apple las dibuja como rectángulos sólidos encima o detrás del texto.
+   Regla: nada de blur, nada de transparencia en sombras ni degradados. Solo colores sólidos.
+   Este archivo se carga AL FINAL, después de cualquier tema. */
+
+*, *::before, *::after { text-shadow: none !important; box-shadow: none !important; filter: none !important; }
+
+/* El "brillo" de las cajas se reemplaza por un segundo borde sólido (outline sigue el radio). */
+.kplate, .badge, .fstep, .card.term, .note.paper, .table, .numbered .n, .fbadge {
+  outline: 3px solid #3A1D0B; outline-offset: 0; }
+.bigbtn { outline: 4px solid #5A2A0C; outline-offset: 0; }
+
+/* Fondos: degradados 100% opacos (sin "transparent" ni rgba). */
+.page.pf { background: radial-gradient(75% 40% at 50% 0%, #2A160A, #0C0908 75%) !important; }
+.page.final { background: radial-gradient(90% 40% at 50% 62%, #2A1609, #0C0908 70%) !important; }
+.page.glow::before { display: none !important; }
+.page.pf::after { opacity: 1 !important; background:
+    linear-gradient(#B85514, #B85514) left top / 30px 2px no-repeat,
+    linear-gradient(#B85514, #B85514) left top / 2px 30px no-repeat,
+    linear-gradient(#B85514, #B85514) right top / 30px 2px no-repeat,
+    linear-gradient(#B85514, #B85514) right top / 2px 30px no-repeat !important; }
+.kwrap::before, .kwrap::after { background: #8A4214 !important; }
+
+/* Colores que antes eran rgba: ahora sólidos ya mezclados con el fondo. */
+.kplate, .badge, .fstep { background: #171009 !important; border-color: #E06A18 !important; }
+.badge.solid { background: #FF7A1A !important; }
+.note.paper { background: #160F0B !important; border-color: #E06A18 !important; }
+.card.term, .table { border-color: #B85514 !important; }
+.checklist li::before { border-color: #C8611A !important; }
+.fb { border-color: #4A2A16 !important; }
+.hero { background: #1A0F0A !important; }
+.cta { background: #1A110C !important; border-color: #6A3412 !important; }
+
+/* La foto de la hoja final trae el desvanecido ya pintado (sin capa transparente encima). */
+.fphoto .fade { display: none !important; }

@@ -90,7 +90,8 @@ def main():
         assets = Path(tmp) / "assets"
         shutil.copytree(skill / "assets", assets)
         css = assets / "jhei.css"
-        css.write_text(css.read_text(encoding="utf-8") + "\n" + (HERE / "tema-portada.css").read_text(encoding="utf-8"), encoding="utf-8")
+        css.write_text(css.read_text(encoding="utf-8") + "\n" + (HERE / "tema-portada.css").read_text(encoding="utf-8")
+                       + "\n" + (HERE / "compat-pdf.css").read_text(encoding="utf-8"), encoding="utf-8")
         mod.ASSETS = assets
         mod.main()
 
