@@ -30,6 +30,7 @@ Cada regalo lleva un número consecutivo para saber en qué regalo va Jhei.
 - Nombre del archivo: `NN_Titulo_Con_Guiones_Bajos_Jhei.pdf` (ej. `14_Editor_de_Video_Claude_Code_Jhei.pdf`).
 - Al terminar, sube el PDF a esa carpeta de Drive con ese nombre y, si estás en el repo, agrega la fila en `REGALOS.md`.
 - Una versión corregida conserva su número.
+- **Al entregar, termina SIEMPRE con el link de Drive solo, en su propio bloque de código** (sin texto alrededor), para que Jhei lo copie y lo pegue en Xavi, su herramienta de automatización. Verifica que el archivo esté compartido como "cualquiera con el link: lector"; si no, compártelo así.
 
 ## Flujo
 1. Define la idea del regalo: una promesa concreta en el título ("Tu Editor de Video / que aprende tu estilo").

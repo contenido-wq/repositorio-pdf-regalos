@@ -11,6 +11,7 @@ Cada regalo nuevo lleva el siguiente número de `REGALOS.md` (ahí dice cuál si
 3. Agrega la fila en `REGALOS.md` con el link de Drive y sube el "siguiente" en 1.
 4. Antes de numerar, revisa esa carpeta de Drive por si se subió un regalo fuera del repo; el número es el mayor que exista + 1.
 5. Una versión corregida conserva su número: reemplaza el archivo, no crea uno nuevo.
+6. **Al entregar, termina SIEMPRE con el link de Drive solo, en su propio bloque de código** (sin texto alrededor), listo para copiarlo y pegarlo en Xavi, la herramienta que automatiza la entrega. Confirma que el archivo esté compartido como "cualquiera con el link: lector"; si no, compártelo así.
 
 ## Cómo se genera un PDF
 
