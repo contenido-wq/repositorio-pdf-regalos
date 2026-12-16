@@ -1,13 +1,23 @@
 # Repositorio de PDF regalo de Jhei Trujillo
 
-Aquí viven los lead magnets (PDF regalo) de @jheitrujillob: un `spec.json` por kit en `kits/<nombre>/`, junto al PDF, la portada del reel y el copy.
+Aquí viven los lead magnets (PDF regalo) de @jheitrujillob: un `spec.json` por kit en `kits/NN-nombre/`, junto al PDF, la portada del reel y el copy.
+
+## Número consecutivo (obligatorio)
+
+Cada regalo nuevo lleva el siguiente número de `REGALOS.md` (ahí dice cuál sigue).
+
+1. Carpeta `kits/NN-titulo-corto/` y PDF `NN_Titulo_Con_Guiones_Bajos_Jhei.pdf`.
+2. Sube el PDF a Drive, carpeta **2026 → Regalos** (id `1tuIa_VXCmDiDujsXTfDKf8tkcA6mLeVu`), con ese mismo nombre.
+3. Agrega la fila en `REGALOS.md` con el link de Drive y sube el "siguiente" en 1.
+4. Antes de numerar, revisa esa carpeta de Drive por si se subió un regalo fuera del repo; el número es el mayor que exista + 1.
+5. Una versión corregida conserva su número: reemplaza el archivo, no crea uno nuevo.
 
 ## Cómo se genera un PDF
 
 Usa SIEMPRE la skill de este repo (es la versión actualizada de `jhei-pdf-regalo`):
 
 ```bash
-python3 skill/jhei-pdf-regalo/scripts/build_pdf.py kits/<nombre>/spec.json kits/<nombre>/<Nombre>.pdf
+python3 skill/jhei-pdf-regalo/scripts/build_pdf.py kits/NN-nombre/spec.json kits/NN-nombre/NN_Titulo_Jhei.pdf
 ```
 
 Lee `skill/jhei-pdf-regalo/SKILL.md` antes de armar un spec. Tema por defecto: `portada` (negro con brillo naranja).

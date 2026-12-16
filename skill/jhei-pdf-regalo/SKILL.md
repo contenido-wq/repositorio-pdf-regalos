@@ -24,6 +24,13 @@ van incrustadas. Nunca uses emojis ni ilustraciones de personas: la cara siempre
 
 Se elige con `--tema=portada|negro|claro` o con `"tema"` en el spec.
 
+## Número consecutivo
+Cada regalo lleva un número consecutivo para saber en qué regalo va Jhei.
+- Antes de generar, busca en Google Drive la carpeta **2026 → Regalos** (id `1tuIa_VXCmDiDujsXTfDKf8tkcA6mLeVu`) y en el repo `contenido-wq/repositorio-pdf-regalos` el archivo `REGALOS.md`. El número nuevo es el mayor que exista + 1 (los archivos `_ANTERIOR` y `_v2` no son regalos nuevos).
+- Nombre del archivo: `NN_Titulo_Con_Guiones_Bajos_Jhei.pdf` (ej. `14_Editor_de_Video_Claude_Code_Jhei.pdf`).
+- Al terminar, sube el PDF a esa carpeta de Drive con ese nombre y, si estás en el repo, agrega la fila en `REGALOS.md`.
+- Una versión corregida conserva su número.
+
 ## Flujo
 1. Define la idea del regalo: una promesa concreta en el título ("Tu Editor de Video / que aprende tu estilo").
    Copy directo, práctico, en español neutro-colombiano. **Muy explicativo**: si el lector es principiante, agrega glosario, requisitos, qué esperar en cada paso, ejemplo del resultado y preguntas frecuentes.
@@ -35,7 +42,7 @@ Se elige con `--tema=portada|negro|claro` o con `"tema"` en el spec.
    Si falta Playwright: `pip install playwright pillow`. Si no encuentra Chromium, el script usa `/opt/pw-browsers/chromium`.
 4. El script termina con `Verificación: capas con máscara=0 · imágenes de más de 200 KB=0`. **Si falla, no entregues el PDF**: corrige el CSS o la imagen y vuelve a generar.
 5. Revisa el PDF real (no solo el preview): `pdftoppm -r 50 -png salida.pdf chk` y abre los PNG. Si una página pasa de 1500 px, sale ADVERTENCIA: pártela en dos.
-6. Entrega con SendUserFile.
+6. Entrega con SendUserFile y sube el PDF numerado a Drive (ver Número consecutivo).
 
 ## Spec
 ```json
