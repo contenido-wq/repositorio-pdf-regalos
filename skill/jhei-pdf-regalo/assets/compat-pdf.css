@@ -1,0 +1,11 @@
+/* Compatibilidad con todos los visores de PDF (iPhone, Mac Preview, Safari, Adobe, Chrome, Android).
+   Chromium convierte las sombras difuminadas, los filtros y los degradados con transparencia en
+   capas con máscara. El visor de Apple las dibuja como rectángulos sólidos encima o detrás del texto.
+   Regla: nada de blur, nada de filter, nada de degradados con transparent/rgba. Solo colores sólidos.
+   Se carga SIEMPRE al final, después de jhei.css y del tema. */
+
+*, *::before, *::after { text-shadow: none !important; box-shadow: none !important; filter: none !important;
+  backdrop-filter: none !important; mix-blend-mode: normal !important; }
+
+/* Decoraciones que solo existían como brillo transparente. */
+.page.glow::before, .fphoto .fade { display: none !important; }

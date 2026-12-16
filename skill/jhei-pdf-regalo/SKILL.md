@@ -1,0 +1,82 @@
+---
+name: "jhei-pdf-regalo"
+description: "Crea los PDF regalo / lead magnets de Jhei Trujillo (@jheitrujillob) en su estilo propio: negro con brillo naranja (tema portada, por defecto), negro clásico o crema claro; titulares en mayúscula + serif cursiva naranja, prompts en ventana tipo Claude Code, formato vertical para celular sin espacios muertos, botones centrados con link clicable y la foto real de Jhei. Todos los PDF salen compatibles con iPhone/Mac (sin sombras con blur ni transparencias) y con imágenes de menos de 200 KB. Úsala siempre que Jhei pida un PDF regalo, kit, guía, recurso descargable, repositorio de prompts, checklist o lead magnet para SU marca personal o AIVI, aunque no diga \"skill\" ni \"PDF\". No la uses para clientes con marca propia (por ejemplo Daisy López tiene su skill)."
+---
+
+# PDF regalo de Jhei Trujillo
+
+Formato: vertical, 720 px de ancho, pensado para leerse en el celular. Cada página mide exactamente lo que mide su contenido: **cero espacios muertos**. Un spec JSON → PDF con Chromium.
+Las fuentes (Google Sans Flex, Instrument Serif Italic, Google Sans Code) y la foto de Jhei (`assets/jhei.jpg`)
+van incrustadas. Nunca uses emojis ni ilustraciones de personas: la cara siempre es la foto real de Jhei.
+
+## Archivos
+- `scripts/build_pdf.py` — spec JSON a PDF. Detecta desbordes, `--preview` (PNG por página) y **verifica compatibilidad al final**.
+- `assets/jhei.css` — base. `assets/tema-portada.css` y `assets/tema-claro.css` — temas. `assets/compat-pdf.css` — reglas de compatibilidad (se carga siempre al final).
+- `assets/fonts/` — tipografías. `assets/jhei.jpg` — foto oficial.
+- `assets/ejemplo-kit-reels.json`, `assets/ejemplo-codigos-chatgpt.json`, `assets/ejemplo-100-comandos.json` — specs de ejemplo.
+
+## Temas
+| tema | cómo se ve | cuándo |
+|---|---|---|
+| `portada` (por defecto) | negro cálido con brillo naranja, títulos en MAYÚSCULA + cursiva naranja subrayada, placas con borde naranja, prompts en ventana tipo Claude Code, esquinas de visor | todos los PDF salvo que Jhei pida otro |
+| `negro` | plantilla original: negro, tarjetas de prompt tipo papel | si pide "el estilo de antes" |
+| `claro` | fondo crema, texto casi negro, acentos naranja | si pide fondo blanco o claro |
+
+Se elige con `--tema=portada|negro|claro` o con `"tema"` en el spec.
+
+## Flujo
+1. Define la idea del regalo: una promesa concreta en el título ("Tu Editor de Video / que aprende tu estilo").
+   Copy directo, práctico, en español neutro-colombiano. **Muy explicativo**: si el lector es principiante, agrega glosario, requisitos, qué esperar en cada paso, ejemplo del resultado y preguntas frecuentes.
+2. Arma el spec copiando un ejemplo.
+3. Genera:
+   ```bash
+   python3 <carpeta-skill>/scripts/build_pdf.py spec.json salida.pdf --preview
+   ```
+   Si falta Playwright: `pip install playwright pillow`. Si no encuentra Chromium, el script usa `/opt/pw-browsers/chromium`.
+4. El script termina con `Verificación: capas con máscara=0 · imágenes de más de 200 KB=0`. **Si falla, no entregues el PDF**: corrige el CSS o la imagen y vuelve a generar.
+5. Revisa el PDF real (no solo el preview): `pdftoppm -r 50 -png salida.pdf chk` y abre los PNG. Si una página pasa de 1500 px, sale ADVERTENCIA: pártela en dos.
+6. Entrega con SendUserFile.
+
+## Spec
+```json
+{ "title": "...", "tema": "portada", "photo": "jhei.jpg", "link": "https://jheitrujillo.com/pv-bio-ig/?utm_source=pdf&utm_medium=lead_magnet&utm_campaign=<nombre-del-pdf>", "author": {"bio": "opcional"},
+  "pages": [ {"type": "cover", ...}, {"type": "content", ...}, {"type": "final", ...} ] }
+```
+Marcado en textos: `==palabras==` → serif cursiva naranja (una por titular, al final), `**negrita**`. En los prompts, `[texto]` se resalta como campo a reemplazar.
+
+**Páginas**
+- `cover`: `kicker`, `title`, `title_italic`, `subtitle`, `hero` (opcional) y `blocks`. `hero`: `tag`, `pre`, `big`, `italic`, `side` (2 líneas), `before`, `after`, `arrow`, `button`, `over`. La foto "antes" se convierte a gris automáticamente.
+- `image`: `src` — imagen a todo el ancho y clicable al link. Úsala cuando Jhei entregue una portada diseñada aparte: va como página 1 en lugar de `cover`.
+- `content`: `kicker` (en tema portada, separa con `·` y sale en placa), `dot`, `title`, `lede`, `dense`, `blocks`.
+- `final`: **última hoja obligatoria** (ver reglas).
+
+**Bloques**
+| type | campos | uso |
+|---|---|---|
+| `lede` | text | párrafo gris |
+| `numbered` | items | pasos 1-2-3 con círculo naranja |
+| `checklist` | items | casillas |
+| `prompt` | chip, label, code, path (opcional) | prompt copiable. Tema portada: ventana de Claude Code con barra `Claude Code > label` (cámbiala con `path`) |
+| `done` | text, label | caja destacada "Listo cuando" |
+| `tip` | text, label | caja "Si te atascas" / "Tu sello" / "Importante" |
+| `table` | rows [[a, b, c]], cols | tabla de 3 columnas |
+| `snips` | items | notas para copiar con borde naranja |
+| `badges` | items, solid (índice relleno) | insignias en fila: "CORTES · B-ROLL · SUBTÍTULOS" |
+| `grid` | items [["Término", "explicación"]] | tarjetas en 2 columnas (glosario, beneficios) |
+| `flow` | items [["Título", "texto"]] (3) | flujo horizontal con flechas |
+| `faq` | items [["Pregunta", "Respuesta"]] | preguntas frecuentes |
+| `cta` | title, text, button | llamada a la acción dentro de una página |
+| `commands` | title, items [["/cmd", "descripción con [TEMA]"]] | lista compacta de comandos (2 categorías de 10 por página) |
+| `footer` | credit, button | pie con foto y "Sigue a @jheitrujillob" |
+
+## Reglas
+- **Compatibilidad iPhone / Mac (obligatoria).** El visor de PDF de Apple dibuja como rectángulos sólidos las capas con transparencia que Chromium crea al exportar. En el CSS nunca uses `text-shadow`, `box-shadow` con blur, `filter`, `backdrop-filter`, `mix-blend-mode` ni degradados con `transparent` o `rgba()`. El "brillo" se hace con bordes sólidos (`outline`) y degradados 100% opacos. Si una foto necesita desvanecido o gris, se pinta dentro de la imagen con Pillow (el script ya lo hace con la foto final y el "antes"). `compat-pdf.css` anula todo esto aunque un tema lo traiga, y `build_pdf.py` verifica el resultado.
+- **Imágenes de menos de 200 KB**, cada una. El script comprime a JPEG automáticamente; si entregas una portada aparte, déjala en JPEG de 1080 px de ancho, calidad 70–80.
+- **Botones**: todos van centrados y clicables con el `link` del spec. Por defecto: https://jheitrujillo.com/pv-bio-ig con UTM `utm_source=pdf&utm_medium=lead_magnet&utm_campaign=<nombre>`.
+- **Títulos, kicker y lede centrados.** Las tarjetas de contenido quedan alineadas a la izquierda.
+- **Sin espacios muertos**: la altura de cada página se ajusta sola. No metas relleno.
+- Etiquetas cortas en el hero y en las tablas (una o dos palabras): no se parten.
+- Nada de degradados en texto: el naranja de las cursivas es sólido.
+- Paleta: fondo #0C0908 (portada) / #0A0A0A (negro) / #FAF7F2 (claro); naranja #FF7A1A (botones), #FF7F24–#FF8A33 (cursivas), #FFB27A (detalles). Nada de rosa ni morado.
+- Si el contenido es adaptado de otro creador, deja el crédito en `footer.credit`.
+- **Cierra siempre con una página `final`** y nada más en ella: un solo botón, sin `footer` ni `cta` en la hoja anterior. Antes de escribirla, lee la página del `link` (curl) para que la oferta, el precio y las fechas coincidan con lo que la persona va a encontrar. Si las fechas ya pasaron, quítalas y avísale a Jhei para que confirme la oferta vigente.

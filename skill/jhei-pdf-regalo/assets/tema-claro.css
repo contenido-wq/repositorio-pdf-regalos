@@ -80,3 +80,9 @@ b, strong { color: #000; }
 .fprice .amt { color: #141210; }
 .bigbtn { color: #1A0A00; box-shadow: 0 0 0 4px rgba(255,122,26,.18), 0 14px 36px rgba(255,106,15,.35); }
 .fnote { color: #8A827B; }
+
+/* --- Compatibilidad: degradados opacos --- */
+.hero { background: radial-gradient(120% 70% at 85% 60%, #FFDDBF, #FFF6EE 60%); }
+.cta { background: radial-gradient(120% 120% at 100% 0%, #FFE2C8, #FFFFFF 55%); }
+.page.final { background: radial-gradient(90% 40% at 50% 62%, #FDE7D3, #FAF7F2 70%); }
+.arrow { border-top-color: #E8630A; }

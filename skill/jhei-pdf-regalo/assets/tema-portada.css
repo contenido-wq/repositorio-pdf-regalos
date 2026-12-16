@@ -123,3 +123,23 @@ h1.title .em::after { content: ""; position: absolute; left: 22%; right: 22%; bo
 
 /* Espacio entre listas y la caja siguiente */
 .page.pf .numbered, .page.pf .checklist { margin-bottom: 24px; }
+
+/* --- Compatibilidad: el brillo se hace con bordes sólidos y degradados opacos --- */
+.kplate, .badge, .fstep, .card.term, .note.paper, .table, .numbered .n, .fbadge { outline: 3px solid #3A1D0B; outline-offset: 0; }
+.bigbtn { outline: 4px solid #5A2A0C; outline-offset: 0; }
+.page.pf { background: radial-gradient(75% 40% at 50% 0%, #2A160A, #0C0908 75%); }
+.page.final { background: radial-gradient(90% 40% at 50% 62%, #2A1609, #0C0908 70%); }
+.page.pf::after { opacity: 1; background:
+    linear-gradient(#B85514, #B85514) left top / 30px 2px no-repeat,
+    linear-gradient(#B85514, #B85514) left top / 2px 30px no-repeat,
+    linear-gradient(#B85514, #B85514) right top / 30px 2px no-repeat,
+    linear-gradient(#B85514, #B85514) right top / 2px 30px no-repeat; }
+.kwrap::before, .kwrap::after { background: #8A4214; }
+.kplate, .badge, .fstep { background: #171009; border-color: #E06A18; }
+.badge.solid { background: #FF7A1A; }
+.note.paper { background: #160F0B; border-color: #E06A18; }
+.card.term, .table { border-color: #B85514; }
+.checklist li::before { border-color: #C8611A; }
+.fb { border-color: #4A2A16; }
+.hero { background: radial-gradient(120% 70% at 85% 60%, #3A1708, #120D0B 60%); border-color: #4A2A16; }
+.cta { background: radial-gradient(120% 120% at 100% 0%, #4A2009, #15110F 55%); border-color: #6A3412; }

@@ -1,0 +1,154 @@
+{
+  "title": "El Kit de 5 Pasos para Editar Reels",
+  "photo": "jhei.jpg",
+  "pages": [
+    {
+      "type": "cover",
+      "kicker": "Kit gratis · @jheitrujillob",
+      "title": "El Kit de 5 Pasos",
+      "title_italic": "para Editar Reels",
+      "subtitle": "Edita un reel hablando a cámara con **Claude Opus 5.5**. Entra el clip en bruto, sale el reel terminado: subtítulos, recorte del fondo, motion graphics y sonido, un paso a la vez.",
+      "hero": {
+        "tag": "Claude Opus 5.5 / Edición de reel",
+        "pre": "Le di a Claude un clip en bruto.",
+        "big": "Editó el",
+        "italic": "reel completo.",
+        "side": ["Sin Premiere.", "Sin After Effects."],
+        "before": "Antes · Bruto",
+        "after": "Después · Claude",
+        "arrow": "5 pasos",
+        "button": "Mira el método de 5 pasos →"
+      },
+      "blocks": [
+        {"type": "numbered", "items": [
+          "Sube tu clip en bruto a Claude y pega el **prompt de configuración**.",
+          "Corre los **5 pasos** en orden, un prompt por paso, en el mismo chat.",
+          "Dale **notas como un director** hasta que quede a tu gusto. Luego exporta."
+        ]}
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Antes de empezar",
+      "title": "Cinco cosas ==primero.==",
+      "blocks": [
+        {"type": "checklist", "items": [
+          "Usa **Claude Opus 5.5** y haz toda la edición en **un solo chat**. Cada paso se construye sobre el anterior.",
+          "Activa **Ejecución de código y creación de archivos** en Configuración → Capacidades. Eso es lo que le permite a Claude cortar video y renderizar archivos.",
+          "Exporta tu clip en bruto a 1080p y que pese **menos de 30 MB**. Recorta el silencio del inicio y del final.",
+          "Graba con un poco de **espacio libre** sobre tu cabeza. Ahí va el texto en el paso 02.",
+          "Pega tus **reglas de estilo** (al final de este documento) justo después del prompt de configuración, o Claude adivinará tu estilo."
+        ]}
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Paso 1 de 7 · Configuración",
+      "title": "Pega esto ==antes que nada.==",
+      "lede": "Convierte a Claude en tu editor: los pasos, el orden y los ajustes de exportación. Envíalo junto con tu clip.",
+      "blocks": [
+        {"type": "prompt", "chip": "Prompt", "label": "Prompt de configuración", "code": "Eres mi editor de reels. Subí un clip en bruto en el que hablo a cámara. Lo vamos a editar en 5 pasos, uno a la vez. Después de cada paso, renderiza una vista previa y espera mis notas.\n\n01 Transcribir: marcas de tiempo palabra por palabra → words.json\n02 Recorte: separarme del fondo, bordes suaves, light wrap, sin contorno\n03 Subtítulos: 1–3 palabras, la palabra clave grande, el resto pequeño\n04 Motion: una escena por idea, disparada en su palabra\n05 Sonido: impactos, toques, campanita, voz encima\nExportación: 1080×1920, 30 fps, H.264, -14 LUFS\n\nCómo trabajar:\n- Hazlo todo con código: Python y ffmpeg para video y audio, HTML/CSS/JS para los gráficos, renderizados cuadro por cuadro en un navegador headless, para que cada gráfico quede sincronizado al cuadro.\n- Mantén una carpeta de proyecto con words.json, la máscara del recorte, cada capa y cada render, para que un cambio en un paso no rompa los demás.\n- Mantén el texto y los gráficos dentro del área segura de Instagram: nada importante en los 220px de arriba, los 380px de abajo ni los 140px de la derecha.\n- Sigue mis reglas de estilo de abajo. Si no cubren algo, elige la opción más limpia y dime cuál elegiste.\n\nEmpieza con el paso 01. No avances hasta que yo diga \"siguiente\".\n\nMis reglas de estilo:\n[pega aquí tus Reglas de Estilo del Reel]"}
+      ]
+    },
+    {
+      "type": "content", "dot": true,
+      "kicker": "Paso 2 de 7 · Paso 01 Transcribir",
+      "title": "Primero, Claude ==escucha.==",
+      "lede": "Cada palabra recibe una marca de tiempo. Los subtítulos, los gráficos y el sonido se sincronizan con este único archivo, y por eso caen justo en el ritmo en vez de andar flotando por ahí.",
+      "blocks": [
+        {"type": "prompt", "chip": "Prompt", "label": "Paso 01 · Transcribir", "code": "Paso 01: Transcribir.\n- Transcribe mi clip palabra por palabra, con un tiempo de inicio y de fin para cada palabra. Guárdalo como words.json.\n- Lista cada pausa de más de 0.4s y cada tropiezo o toma repetida, con sus marcas de tiempo. No cortes nada todavía.\n- Muéstrame la transcripción en una tabla para que pueda corregir las palabras mal entendidas."},
+        {"type": "prompt", "chip": "Luego", "accent": true, "label": "Ajusta el corte", "code": "Corta las pausas y los tropiezos que listaste. Deja unos 0.1s de respiro a cada lado de cada corte. Reajusta los tiempos de words.json al nuevo corte y renderiza una vista previa preliminar."},
+        {"type": "done", "text": "Tienes **words.json**, cada palabra está bien escrita y el corte preliminar no tiene tiempos muertos. Luego escribe **siguiente**."},
+        {"type": "tip", "text": "Si Claude no puede descargar un modelo de voz, pídele que use **un modelo Whisper o Parakeet de los releases de sherpa-onnx en GitHub**. Ambos dan tiempos a nivel de palabra."}
+      ]
+    },
+    {
+      "type": "content", "dot": true,
+      "kicker": "Paso 3 de 7 · Paso 02 Recorte",
+      "title": "Luego te recorta ==del encuadre.==",
+      "lede": "Cuadro por cuadro, con bordes suaves y sin contorno tipo sticker. Esto es lo que permite que el texto quede detrás de tu cabeza y que los fondos cambien a tu alrededor.",
+      "blocks": [
+        {"type": "prompt", "chip": "Prompt", "label": "Paso 02 · Recorte", "code": "Paso 02: Recorte.\n- Sepárame del fondo en cada cuadro y guárdalo como una máscara (matte) que pueda reutilizar en los pasos siguientes.\n- Bordes suaves, con un leve desenfoque de borde y light wrap. Sin contorno blanco, sin resplandor.\n- Rellena cualquier hueco en mi cuerpo y mis manos, y conserva el detalle del cabello.\n- Renderiza una revisión: yo sobre un fondo de cuadros (checkerboard) y luego yo sobre un fondo oscuro con una palabra grande detrás de mi cabeza."},
+        {"type": "done", "text": "El video de revisión muestra bordes de cabello limpios, sin contorno blanco y sin huecos en tus manos. Luego escribe **siguiente**."},
+        {"type": "tip", "text": "¿Bordes ásperos o con parpadeo? Pide **un modelo de video matting como RobustVideoMatting (ONNX)**, ejecutado al doble de tamaño, y luego rellena los huecos dentro del cuerpo."}
+      ]
+    },
+    {
+      "type": "content", "dot": true,
+      "kicker": "Paso 4 de 7 · Paso 03 Subtítulos",
+      "title": "Subtítulos que ==siguen tu voz.==",
+      "lede": "Cada palabra aparece en el momento en que la dices. Una palabra clave se agranda. El resto se queda pequeño.",
+      "blocks": [
+        {"type": "prompt", "chip": "Prompt", "label": "Paso 03 · Subtítulos", "code": "Paso 03: Subtítulos.\n- Usa words.json. Muestra de 1 a 3 palabras a la vez, cada una apareciendo en el momento en que se dice.\n- Elige una palabra clave por oración y ponla grande con mi estilo de palabra clave. Todo lo demás se queda pequeño.\n- Mantén cada subtítulo en pantalla al menos 0.4s y nunca pongas uno sobre mi cara.\n- Lista las palabras clave que elegiste antes de renderizar, para que pueda cambiarlas."},
+        {"type": "done", "text": "Cada subtítulo aparece en su palabra, hay una palabra clave grande por oración y nada queda sobre tu cara. Luego escribe **siguiente**."}
+      ]
+    },
+    {
+      "type": "content", "dot": true,
+      "kicker": "Paso 5 de 7 · Paso 04 Motion",
+      "title": "Cada gráfico ==cae en una palabra.==",
+      "lede": "Claude lee la transcripción, planea una escena por idea y luego construye cada una en código, sincronizada al cuadro. Aprueba el plan antes de que construya nada.",
+      "blocks": [
+        {"type": "prompt", "chip": "Prompt", "label": "Paso 04 · Motion", "code": "Paso 04: Motion.\n- Lee words.json y planea una escena por idea: la palabra disparadora, su tiempo, qué aparece en pantalla y por qué.\n- Muéstrame el plan en una tabla y espera mi OK.\n- Construye cada escena en HTML/CSS, dispárala en su palabra y compónla con el recorte para que los gráficos puedan quedar detrás de mí o delante de mí.\n- Una idea en pantalla a la vez. Entra rápido, se sostiene, sale limpio."},
+        {"type": "table", "rows": [
+          ["sobreanálisis", "00:04.40", "Pila de notificaciones de “tu cerebro”"],
+          ["caminando, limpiando, bañándome", "00:10.00", "Tres íconos de apps, tocados uno por uno"],
+          ["Harvard Medical School", "00:16.24", "Tarjeta de fuente que escribe el año"]
+        ]},
+        {"type": "done", "text": "Aprobaste el plan y cada gráfico cae en su palabra, con una sola idea en pantalla a la vez. Luego escribe **siguiente**."}
+      ]
+    },
+    {
+      "type": "content", "dot": true,
+      "kicker": "Paso 6 de 7 · Paso 05 Sonido",
+      "title": "Luego diseña ==el sonido.==",
+      "lede": "Un impacto en el gancho, un toque en cada clic, una campanita para cerrar. Luego, una mezcla fuerte y limpia para el celular.",
+      "blocks": [
+        {"type": "prompt", "chip": "Prompt", "label": "Paso 05 · Sonido", "code": "Paso 05: Sonido.\n- Agrega efectos de sonido en las marcas del paso 04: un impacto en el gancho, un toque en cada clic, un whoosh en cada cambio de escena, una campanita para cerrar.\n- Mantén mi voz encima. Si agregas música, bájale el volumen (ducking) cuando yo hable.\n- Limpia mi voz (quita el retumbo y el siseo), luego masteriza a -14 LUFS con picos por debajo de -1 dB.\n- Renderiza el final en MP4 H.264 de 1080×1920 a 30 fps, más un cuadro de portada."},
+        {"type": "done", "text": "Escuchas un sonido en cada corte y cada clic, tu voz va encima y el MP4 es de 1080×1920."},
+        {"type": "tip", "label": "Tu sello", "text": "¿Quieres tu propio sonido? **Sube tus archivos de efectos (WAV)** y pídele a Claude que los use en lugar de generar nuevos."}
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Paso 7 de 7 · Dirige y exporta",
+      "title": "Tú no editas. ==Diriges.==",
+      "lede": "Mira la vista previa y envía notas como si le dieras instrucciones a un editor. Copia y pega la que necesites.",
+      "blocks": [
+        {"type": "snips", "items": [
+          "El contorno alrededor de mí se ve falso. Solo bordes suaves, con un leve light wrap.",
+          "Ese gráfico me tapa la cara. Súbelo y deja mi cara despejada.",
+          "Hay demasiado en pantalla. Una idea a la vez.",
+          "El gráfico de [palabra] entra tarde. Dispáralo 3 cuadros antes.",
+          "Los subtítulos pasan muy rápido. Mantén cada uno al menos 0.4s.",
+          "Haz que el gancho pegue más fuerte: una primera palabra más grande y un impacto en el primer cuadro.",
+          "Usa los colores de mi marca: [códigos hex]. Deja todo lo demás igual.",
+          "Vuelve a renderizar solo de 00:04 a 00:07. Deja el resto como está."
+        ]}
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Antes de publicar",
+      "title": "Revísalo ==en un celular.==",
+      "blocks": [
+        {"type": "checklist", "items": [
+          "Míralo dos veces en tu celular: con **sonido** y luego **sin sonido**. En ambos casos debe entenderse.",
+          "Asegúrate de que nada importante quede debajo de los botones de Instagram ni de la descripción.",
+          "Elige como portada un cuadro con **una palabra grande** en pantalla.",
+          "Déjalo en **−14 LUFS** para que no suene más bajo que el reel anterior."
+        ]}
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Reglas de estilo",
+      "title": "Mis reglas ==de estilo.==",
+      "lede": "Pégalas al final del prompt de configuración. Cambia las fuentes y los colores por los de tu marca. Claude las sigue en cada paso.",
+      "blocks": [
+        {"type": "prompt", "chip": "Archivo", "label": "Reglas-de-Estilo-Reel.md", "code": "# Reglas de Estilo del Reel\n\n## Lienzo\n- 1080×1920, 30 fps.\n- Área segura: mantén el texto fuera de los 220px de arriba, los 380px de abajo y los 140px de la derecha.\n\n## Tipografía\n- Palabras clave: una serif en cursiva (p. ej. Instrument Serif Italic), grande, una por oración.\n- Palabras de apoyo: una sans limpia (p. ej. Google Sans o Inter), semibold, pequeña.\n- Etiquetas y texto de interfaz: una mono (p. ej. Google Sans Code), en mayúsculas, con espaciado amplio.\n- Máximo 3 palabras en pantalla. Nunca sobre mi cara.\n\n## Color\n- Fondo: casi negro #0A0A0A con un suave resplandor naranja.\n- Degradado de acento: #FFC48A → #FF7A1A → #E2410B.\n- Texto: #F5F5F4. Texto atenuado: #A3A3A3.\n\n## Movimiento\n- Entrada rápida (0.2–0.35s), se sostiene, salida limpia. Ease-out en las entradas.\n- Una idea por escena. Cada escena se dispara en su palabra disparadora.\n- Usa texto detrás de mí (recorte) para ganchos y palabras grandes.\n- Push-ins sutiles (máx. 6%) en los énfasis. Sin zooms temblorosos.\n\n## Sonido\n- Impacto en el gancho, toque en los clics, whoosh en los cambios de escena, campanita para cerrar.\n- La voz siempre encima. Masteriza a -14 LUFS, picos por debajo de -1 dB.\n\n## Qué no hacer\n- Sin contorno blanco tipo sticker alrededor de mí.\n- Sin subtítulos con emojis, sin colores arcoíris, máximo 2 fuentes en pantalla."},
+        {"type": "footer", "credit": "Adaptado al español de “The 5-Pass Reel Edit Kit” (@zeeuiux)."}
+      ]
+    }
+  ]
+}

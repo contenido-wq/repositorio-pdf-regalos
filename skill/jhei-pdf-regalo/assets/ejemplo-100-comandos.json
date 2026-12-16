@@ -1,0 +1,650 @@
+{
+ "title": "100 Comandos de ChatGPT para aprender más rápido",
+ "link": "https://jheitrujillo.com/pv-bio-ig/?utm_source=pdf&utm_medium=lead_magnet&utm_campaign=100-comandos-chatgpt",
+ "pages": [
+  {
+   "type": "cover",
+   "kicker": "Regalo gratis · @jheitrujillob",
+   "title": "100 Comandos de ChatGPT",
+   "title_italic": "para estudiar mejor",
+   "subtitle": "Deja de usar ChatGPT solo para \"preguntar cosas\". Con **un comando** le dices exactamente qué formato quieres: resumen, examen, flashcards o plan de estudio.",
+   "hero": {
+    "tag": "ChatGPT / Modo estudio",
+    "pre": "Dejé de hacerle preguntas a ChatGPT.",
+    "big": "Ahora le doy",
+    "italic": "comandos.",
+    "side": [
+     "Aprendes más rápido.",
+     "Recuerdas más."
+    ],
+    "before": "Antes",
+    "after": "Después · Comandos",
+    "arrow": "+100",
+    "button": "Más recursos gratis →"
+   },
+   "blocks": [
+    {
+     "type": "numbered",
+     "items": [
+      "Escribe el **comando** y luego tu tema. Ej: /flashcards la Revolución Francesa.",
+      "Si ChatGPT no lo reconoce, **copia también la descripción** del comando. Funciona igual.",
+      "No los memorices todos: **combina 4 o 5** según lo que necesites (página final)."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "content",
+   "kicker": "Antes de empezar",
+   "title": "Lo que nadie ==te explica.==",
+   "lede": "Estos comandos funcionan como **instrucciones escritas por ti**. No son funciones mágicas del sistema: son atajos para pedirle a ChatGPT un tipo específico de respuesta.",
+   "blocks": [
+    {
+     "type": "checklist",
+     "items": [
+      "Cambia siempre lo que está entre corchetes, como [TEMA], por **tu tema real**. Entre más concreto, mejor la respuesta.",
+      "Haz todo en **un mismo chat**: así ChatGPT recuerda lo que ya estudiaste y cada comando se apoya en el anterior.",
+      "Dile tu nivel (principiante, intermedio o avanzado). **Cambia por completo** la forma en que te explica.",
+      "Si la respuesta es muy larga o muy corta, pídelo: \"más corto\", \"con más ejemplos\", \"en tabla\"."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "content",
+   "dot": true,
+   "kicker": "Bonus · 4 comandos para empezar",
+   "title": "Los 4 que ==más vas a usar.==",
+   "lede": "Copia el bloque completo la primera vez. Después, con escribir el comando y el tema basta.",
+   "blocks": [
+    {
+     "type": "prompt",
+     "chip": "/cheatsheet",
+     "accent": true,
+     "label": "Bonus 1 · Hoja resumen",
+     "code": "/cheatsheet\nCrea una hoja resumen de una sola página sobre [TEMA].\nIncluye únicamente:\n- Conceptos clave.\n- Definiciones.\n- Fórmulas si aplican.\n- Datos importantes.\n- Errores comunes.\n- Ejemplos rápidos.\nHazlo fácil de escanear antes de un examen o presentación."
+    },
+    {
+     "type": "prompt",
+     "chip": "/blueprint",
+     "accent": true,
+     "label": "Bonus 2 · El tema como sistema",
+     "code": "/blueprint\nDesglosa [TEMA] como un sistema completo.\nExplícame:\n- Sus partes principales.\n- Cómo se relacionan.\n- Qué depende de qué.\n- Qué debería aprender primero.\n- Qué conceptos son fundamentales.\n- Qué conceptos son secundarios.\nOrganízalo desde lo más básico hasta lo más avanzado."
+    }
+   ]
+  },
+  {
+   "type": "content",
+   "dot": true,
+   "kicker": "Bonus · 4 comandos para empezar",
+   "title": "Estudia ==y conecta ideas.==",
+   "lede": "Flashcards para comprobar que entendiste, no solo que memorizaste. Mapa mental para ver el tema completo de un vistazo.",
+   "blocks": [
+    {
+     "type": "prompt",
+     "chip": "/flashcards",
+     "accent": true,
+     "label": "Bonus 3 · Tarjetas de estudio",
+     "code": "/flashcards\nConvierte [TEMA] en tarjetas de estudio.\nFormato:\nPregunta:\nRespuesta:\nCrea primero las preguntas esenciales y después aumenta progresivamente la dificultad.\nIncluye algunas preguntas diseñadas para detectar si realmente entendí el concepto y no solamente lo memoricé."
+    },
+    {
+     "type": "prompt",
+     "chip": "/mindmap",
+     "accent": true,
+     "label": "Bonus 4 · Mapa mental",
+     "code": "/mindmap\nOrganiza [TEMA] como un mapa mental jerárquico.\nUtiliza esta estructura:\nTema principal\n→ Categoría\n→ Subcategoría\n→ Concepto\n→ Ejemplo\nMuéstrame claramente cómo se conecta cada parte."
+    }
+   ]
+  },
+  {
+   "type": "content",
+   "dot": true,
+   "kicker": "Comandos 01 a 20 · Resumir y entender",
+   "title": "Primero, ==entiéndelo.==",
+   "blocks": [
+    {
+     "type": "commands",
+     "title": "Para resumir",
+     "items": [
+      [
+       "/summary",
+       "Resume [TEMA] en máximo 10 puntos."
+      ],
+      [
+       "/simple",
+       "Explícame [TEMA] utilizando palabras sencillas."
+      ],
+      [
+       "/eli5",
+       "Explícame [TEMA] como si tuviera 5 años, sin perder la idea central."
+      ],
+      [
+       "/onepage",
+       "Convierte [TEMA] en un resumen que pueda caber en una sola página."
+      ],
+      [
+       "/keypoints",
+       "Extrae únicamente las ideas fundamentales de [TEMA]."
+      ],
+      [
+       "/tl;dr",
+       "Dame una versión extremadamente breve de [TEMA]."
+      ],
+      [
+       "/important",
+       "Dime qué 20% de [TEMA] me permite comprender aproximadamente el 80% restante."
+      ],
+      [
+       "/essentials",
+       "Enséñame solamente lo indispensable de [TEMA]."
+      ],
+      [
+       "/definitions",
+       "Haz una lista con los términos esenciales de [TEMA] y sus definiciones."
+      ],
+      [
+       "/glossary",
+       "Crea un glosario completo de [TEMA]."
+      ]
+     ]
+    },
+    {
+     "type": "commands",
+     "title": "Para entender mejor",
+     "items": [
+      [
+       "/explain",
+       "Explícame [TEMA] paso a paso."
+      ],
+      [
+       "/analogy",
+       "Explícame [TEMA] utilizando una analogía sencilla."
+      ],
+      [
+       "/example",
+       "Explícame [TEMA] utilizando ejemplos concretos."
+      ],
+      [
+       "/realworld",
+       "Dame aplicaciones reales de [TEMA]."
+      ],
+      [
+       "/why",
+       "Explícame por qué [CONCEPTO] funciona de esa manera."
+      ],
+      [
+       "/how",
+       "Explícame exactamente cómo funciona [CONCEPTO]."
+      ],
+      [
+       "/compare",
+       "Compara [CONCEPTO A] vs [CONCEPTO B]."
+      ],
+      [
+       "/difference",
+       "Explícame las diferencias principales entre [A] y [B]."
+      ],
+      [
+       "/connections",
+       "Muéstrame cómo [TEMA] se relaciona con otros conceptos."
+      ],
+      [
+       "/firstprinciples",
+       "Explícame [TEMA] desde primeros principios."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "content",
+   "dot": true,
+   "kicker": "Comandos 21 a 40 · Estudiar y evaluarte",
+   "title": "Ahora, ==ponte a prueba.==",
+   "blocks": [
+    {
+     "type": "commands",
+     "title": "Para estudiar",
+     "items": [
+      [
+       "/studyplan",
+       "Crea un plan para aprender [TEMA] en [NÚMERO] días."
+      ],
+      [
+       "/roadmap",
+       "Crea una ruta de aprendizaje desde principiante hasta avanzado sobre [TEMA]."
+      ],
+      [
+       "/lesson",
+       "Dame una clase estructurada sobre [TEMA]."
+      ],
+      [
+       "/course",
+       "Divide [TEMA] en un minicurso por módulos."
+      ],
+      [
+       "/curriculum",
+       "Diseña un plan de estudios completo para dominar [TEMA]."
+      ],
+      [
+       "/daily",
+       "Dime qué debería estudiar hoy para avanzar en [TEMA]."
+      ],
+      [
+       "/weekly",
+       "Crea un programa semanal para estudiar [TEMA]."
+      ],
+      [
+       "/prerequisites",
+       "Dime qué debería conocer antes de aprender [TEMA]."
+      ],
+      [
+       "/progression",
+       "Organiza los conceptos de [TEMA] según dificultad."
+      ],
+      [
+       "/mastery",
+       "Dime qué debería dominar para poder decir que entiendo realmente [TEMA]."
+      ]
+     ]
+    },
+    {
+     "type": "commands",
+     "title": "Para ponerte a prueba",
+     "items": [
+      [
+       "/quiz",
+       "Hazme un quiz sobre [TEMA]."
+      ],
+      [
+       "/test",
+       "Crea un examen sobre [TEMA]."
+      ],
+      [
+       "/multiplechoice",
+       "Hazme 10 preguntas de selección múltiple sobre [TEMA]."
+      ],
+      [
+       "/truefalse",
+       "Crea preguntas de verdadero o falso sobre [TEMA]."
+      ],
+      [
+       "/challenge",
+       "Ponme un reto relacionado con [TEMA]."
+      ],
+      [
+       "/exam",
+       "Diseña un examen completo con distintos niveles de dificultad."
+      ],
+      [
+       "/oralexam",
+       "Hazme preguntas una por una como si estuviera en un examen oral."
+      ],
+      [
+       "/diagnostic",
+       "Evalúa cuánto sé actualmente sobre [TEMA]."
+      ],
+      [
+       "/weakness",
+       "Hazme preguntas hasta detectar cuáles son mis vacíos sobre [TEMA]."
+      ],
+      [
+       "/score",
+       "Evalúa mis respuestas sobre [TEMA] y dame una calificación con retroalimentación."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "content",
+   "dot": true,
+   "kicker": "Comandos 41 a 60 · Memorizar y profundizar",
+   "title": "Que no se te ==olvide nada.==",
+   "blocks": [
+    {
+     "type": "commands",
+     "title": "Para memorizar",
+     "items": [
+      [
+       "/mnemonics",
+       "Crea reglas mnemotécnicas para recordar [TEMA]."
+      ],
+      [
+       "/memory",
+       "Dame técnicas para memorizar los conceptos principales de [TEMA]."
+      ],
+      [
+       "/recall",
+       "Hazme preguntas para practicar recuperación activa sobre [TEMA]."
+      ],
+      [
+       "/spaced",
+       "Crea un plan de repetición espaciada para aprender [TEMA]."
+      ],
+      [
+       "/association",
+       "Ayúdame a asociar conceptos de [TEMA] con imágenes o ideas fáciles de recordar."
+      ],
+      [
+       "/storymemory",
+       "Convierte los conceptos de [TEMA] en una historia fácil de recordar."
+      ],
+      [
+       "/acronym",
+       "Crea un acrónimo para memorizar [LISTA]."
+      ],
+      [
+       "/chunks",
+       "Divide [TEMA] en bloques pequeños fáciles de memorizar."
+      ],
+      [
+       "/review",
+       "Hazme un repaso rápido de [TEMA]."
+      ],
+      [
+       "/recap",
+       "Recuérdame lo más importante que hemos aprendido sobre [TEMA]."
+      ]
+     ]
+    },
+    {
+     "type": "commands",
+     "title": "Para profundizar",
+     "items": [
+      [
+       "/deepdive",
+       "Haz un análisis profundo de [TEMA]."
+      ],
+      [
+       "/advanced",
+       "Explícame los conceptos avanzados de [TEMA]."
+      ],
+      [
+       "/expert",
+       "Explícame [TEMA] como si ya tuviera conocimientos intermedios."
+      ],
+      [
+       "/nuances",
+       "Muéstrame los matices y excepciones de [TEMA]."
+      ],
+      [
+       "/limitations",
+       "Explícame las principales limitaciones de [CONCEPTO]."
+      ],
+      [
+       "/critique",
+       "Analiza críticamente [IDEA O TEORÍA]."
+      ],
+      [
+       "/debate",
+       "Presenta los principales argumentos a favor y en contra de [TEMA]."
+      ],
+      [
+       "/perspectives",
+       "Muéstrame distintas perspectivas sobre [TEMA]."
+      ],
+      [
+       "/edgecases",
+       "Dame casos extremos o excepciones relacionadas con [TEMA]."
+      ],
+      [
+       "/misconceptions",
+       "Dime cuáles son los errores de comprensión más comunes sobre [TEMA]."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "content",
+   "dot": true,
+   "kicker": "Comandos 61 a 80 · Practicar e investigar",
+   "title": "Del libro ==a la vida real.==",
+   "blocks": [
+    {
+     "type": "commands",
+     "title": "Para practicar",
+     "items": [
+      [
+       "/exercise",
+       "Crea ejercicios prácticos sobre [TEMA]."
+      ],
+      [
+       "/practice",
+       "Dame una práctica guiada de [TEMA]."
+      ],
+      [
+       "/problems",
+       "Crea problemas para resolver relacionados con [TEMA]."
+      ],
+      [
+       "/scenario",
+       "Crea un escenario real donde tenga que aplicar [TEMA]."
+      ],
+      [
+       "/case",
+       "Dame un caso práctico sobre [TEMA]."
+      ],
+      [
+       "/simulation",
+       "Simula una situación donde necesite utilizar [TEMA]."
+      ],
+      [
+       "/roleplay",
+       "Haz un roleplay para practicar [HABILIDAD]."
+      ],
+      [
+       "/project",
+       "Diseña un proyecto práctico para aprender [TEMA]."
+      ],
+      [
+       "/assignment",
+       "Dame una tarea para practicar [TEMA]."
+      ],
+      [
+       "/feedback",
+       "Evalúa mi ejercicio y dime exactamente cómo mejorarlo."
+      ]
+     ]
+    },
+    {
+     "type": "commands",
+     "title": "Para investigar",
+     "items": [
+      [
+       "/research",
+       "Haz una estructura de investigación sobre [TEMA]."
+      ],
+      [
+       "/questions",
+       "Genera las preguntas más importantes que debería investigar sobre [TEMA]."
+      ],
+      [
+       "/sources",
+       "Dime qué tipos de fuentes debería consultar para estudiar [TEMA]."
+      ],
+      [
+       "/framework",
+       "Crea un marco para analizar [TEMA]."
+      ],
+      [
+       "/timeline",
+       "Organiza [TEMA] cronológicamente."
+      ],
+      [
+       "/causes",
+       "Explícame las causas principales de [EVENTO O FENÓMENO]."
+      ],
+      [
+       "/effects",
+       "Explícame las consecuencias de [EVENTO O FENÓMENO]."
+      ],
+      [
+       "/proscons",
+       "Dame ventajas y desventajas de [TEMA]."
+      ],
+      [
+       "/evidence",
+       "Dime qué evidencias necesitaría para evaluar [AFIRMACIÓN]."
+      ],
+      [
+       "/verify",
+       "Ayúdame a comprobar si esta afirmación es correcta: [AFIRMACIÓN]."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "content",
+   "dot": true,
+   "kicker": "Comandos 81 a 100 · Organizar y acelerar",
+   "title": "Aprende ==el doble de rápido.==",
+   "blocks": [
+    {
+     "type": "commands",
+     "title": "Para organizar información",
+     "items": [
+      [
+       "/table",
+       "Organiza [TEMA] en una tabla comparativa."
+      ],
+      [
+       "/categories",
+       "Clasifica la información de [TEMA] por categorías."
+      ],
+      [
+       "/hierarchy",
+       "Ordena [TEMA] jerárquicamente."
+      ],
+      [
+       "/sequence",
+       "Organiza [PROCESO] en el orden correcto."
+      ],
+      [
+       "/checklist",
+       "Convierte [TEMA] en una lista de verificación."
+      ],
+      [
+       "/steps",
+       "Explícame [PROCESO] paso a paso."
+      ],
+      [
+       "/frameworks",
+       "Dime qué frameworks puedo utilizar para entender [TEMA]."
+      ],
+      [
+       "/matrix",
+       "Organiza [TEMA] utilizando una matriz de comparación."
+      ],
+      [
+       "/decisiontree",
+       "Crea un árbol de decisión para [PROBLEMA]."
+      ],
+      [
+       "/structure",
+       "Dame la estructura completa de [TEMA]."
+      ]
+     ]
+    },
+    {
+     "type": "commands",
+     "title": "Para aprender más rápido",
+     "items": [
+      [
+       "/80-20",
+       "Aplica el principio de Pareto a [TEMA] y dime qué debería aprender primero."
+      ],
+      [
+       "/fasttrack",
+       "Diseña la ruta más rápida para entender [TEMA] sin saltarme los fundamentos."
+      ],
+      [
+       "/mistakes",
+       "Dime los errores más comunes de alguien que aprende [TEMA]."
+      ],
+      [
+       "/shortcuts",
+       "Dame atajos mentales útiles para comprender [TEMA]."
+      ],
+      [
+       "/questionsfirst",
+       "Antes de explicarme [TEMA], hazme preguntas para conocer mi nivel."
+      ],
+      [
+       "/socratic",
+       "Enséñame [TEMA] con el método socrático: hazme preguntas en lugar de darme las respuestas."
+      ],
+      [
+       "/teachback",
+       "Explícame [TEMA] y después pídeme que te lo explique con mis propias palabras."
+      ],
+      [
+       "/feynman",
+       "Ayúdame a aprender [TEMA] utilizando la técnica Feynman."
+      ],
+      [
+       "/interleave",
+       "Crea una sesión de práctica intercalada combinando diferentes conceptos de [TEMA]."
+      ],
+      [
+       "/finalreview",
+       "Crea una revisión final de [TEMA] con conceptos, preguntas y errores frecuentes."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "content",
+   "kicker": "El truco real",
+   "title": "No memorices 100. ==Combina 4.==",
+   "lede": "Elige 4 o 5 según lo que necesites y úsalos en fila, en el mismo chat.",
+   "blocks": [
+    {
+     "type": "snips",
+     "items": [
+      "**Para aprender un tema nuevo:** /blueprint → /simple → /flashcards → /quiz",
+      "**Para preparar un examen:** /cheatsheet → /recall → /exam → /weakness",
+      "**Para dominar una habilidad:** /roadmap → /practice → /feedback → /mastery",
+      "**Para entender algo complejo:** /firstprinciples → /analogy → /example → /teachback"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "content",
+   "dot": true,
+   "kicker": "Prompt extra",
+   "title": "Convierte ChatGPT ==en tu tutor.==",
+   "lede": "Copia esto, llena los corchetes y deja que ChatGPT te enseñe en vez de solo responderte.",
+   "blocks": [
+    {
+     "type": "prompt",
+     "chip": "Copiar",
+     "accent": true,
+     "label": "Tutor personal",
+     "code": "Actúa como mi tutor personal para aprender [TEMA].\nMi nivel actual es [PRINCIPIANTE / INTERMEDIO / AVANZADO].\nMi objetivo es [OBJETIVO].\nTengo [TIEMPO DISPONIBLE] para estudiar.\nNo quiero que simplemente me des las respuestas.\nQuiero que:\n1. Evalúes primero mi nivel.\n2. Dividas el tema en partes.\n3. Me enseñes una parte a la vez.\n4. Utilices ejemplos.\n5. Me hagas preguntas.\n6. Detectes mis errores.\n7. Me expliques nuevamente lo que no entienda.\n8. Utilices recuperación activa.\n9. Hagas repasos periódicos.\n10. Aumentes progresivamente la dificultad.\n\nEmpieza evaluando mi nivel con 5 preguntas."
+    }
+   ]
+  },
+  {
+   "type": "final",
+   "kicker": "Taller en vivo · 22, 23 y 24 de noviembre",
+   "title": "Ahora convierte tus vistas",
+   "title_italic": "en ventas con IA.",
+   "text": "En **3 clases en vivo** te enseño mi **Método V3**: contenido viral, una comunidad de fans y un sistema con IA que convierte seguidores en ventas. Incluso si hoy nadie te ve en redes.",
+   "bullets": [
+    "**3 clases prácticas en vivo** creando tus primeros videos",
+    "**Skills de Claude** hechas por mí: ideas, guiones y ventas",
+    "**Comunidad privada** con grabaciones y soporte",
+    "**Ebook + bonos:** 50 ideas, guiones PEST y calendario 90 días"
+   ],
+   "price": "$9,97 USD",
+   "price_note": "Pago 100% seguro en la moneda de tu país",
+   "button": "¡Quiero mi cupo ahora! →",
+   "note": "Toca el botón · Cupos limitados en vivo"
+  }
+ ]
+}
