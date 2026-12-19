@@ -1,0 +1,351 @@
+{
+  "title": "Edita con IA sin que parezca basura",
+  "tema": "portada",
+  "photo": "jhei.jpg",
+  "link": "https://jheitrujillo.com/pv-bio-ig/?utm_source=pdf&utm_medium=lead_magnet&utm_campaign=editar-con-ia-sin-basura",
+  "pages": [
+    {
+      "type": "cover",
+      "kicker": "Kit gratis · Edición con IA",
+      "title": "Edita con IA",
+      "title_italic": "sin que parezca basura.",
+      "subtitle": "Las **5 reglas** que le doy a Claude para que mis videos no se vean hechos por una máquina, y el **prompt completo** para que las uses hoy mismo.",
+      "hero": {
+        "tag": "Claude / Edición de video",
+        "pre": "Le pedí a Claude 5 cosas.",
+        "big": "Y dejó de",
+        "italic": "verse a IA.",
+        "side": [
+          "Sin plantillas.",
+          "Sin transiciones."
+        ],
+        "before": "Antes · Genérico",
+        "after": "Después · Tu estilo",
+        "arrow": "5 reglas",
+        "button": "Ver las 5 reglas →"
+      },
+      "blocks": [
+        {
+          "type": "badges",
+          "items": [
+            "Títulos",
+            "Recursos",
+            "Imágenes",
+            "Cortes",
+            "Movimiento"
+          ],
+          "solid": 4
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "El problema · Por qué se nota",
+      "title": "Todos editan con IA. ==Pocos se ven bien.==",
+      "lede": "Claude edita rápido, pero si no le das reglas, usa siempre las mismas decisiones por defecto. Esas decisiones son las que hacen que la gente diga \"esto lo hizo una IA\" y pase de largo en los primeros 2 segundos.",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            [
+              "Letras elegantes",
+              "Títulos con **serifa en cursiva** que parecen de invitación de boda, no de TikTok."
+            ],
+            [
+              "Fotos flotando",
+              "Imágenes con **esquinas redondeadas, bordes y sombras** que se deslizan solas por la pantalla."
+            ],
+            [
+              "Transiciones",
+              "Barridos, giros y fundidos entre cada corte. **Distraen** y alargan el video."
+            ],
+            [
+              "Silencios",
+              "Pausas y respiraciones que nadie cortó. El video se siente **lento**."
+            ],
+            [
+              "Todo quieto",
+              "Minutos enteros con la misma toma. **Monótono** = la gente se va."
+            ],
+            [
+              "Recursos genéricos",
+              "Imágenes de banco que no muestran **lo que realmente estás explicando**."
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "label": "La idea de este kit",
+          "text": "No necesitas otra herramienta. Necesitas **decirle a Claude qué no hacer**. Las 5 reglas de las páginas siguientes son exactamente eso, y al final las tienes juntas en un solo prompt."
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Regla 1 de 5 · Títulos",
+      "title": "Títulos estilo ==TikTok.==",
+      "lede": "El texto en pantalla es lo primero que la gente lee, incluso con el sonido apagado. Tiene que verse **nativo de la red**, no como un diseño de Canva.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "Letra **sans serif gruesa** (tipo la de TikTok o Instagram). **Nunca serifas ni cursivas.**",
+            "El **gancho** de los primeros segundos va arriba, grande y fácil de leer en 1 segundo.",
+            "Fondo del texto: **sin fondo**, **caja blanca con letra negra** o **caja negra con letra blanca**. Nada de degradados ni colores neón.",
+            "Subtítulos de **pocas palabras a la vez**, resaltando la palabra clave, centrados en la parte baja de la cara."
+          ]
+        },
+        {
+          "type": "snips",
+          "items": [
+            "Usa títulos estilo TikTok: sans serif gruesa, nunca serifas ni cursivas. Ganchos en pantalla sin fondo, o con caja blanca o negra."
+          ]
+        },
+        {
+          "type": "done",
+          "label": "Así lo reconoces",
+          "text": "Si pausas el video y el texto **parece una captura de TikTok**, está bien. Si parece un póster o una invitación, cámbialo."
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Regla 2 de 5 · Recursos",
+      "title": "Muestra lo ==real.==",
+      "lede": "Cuando hablas de una herramienta, un perfil o un resultado, la gente quiere **verlo**. Una grabación de pantalla vale más que cualquier gráfico bonito.",
+      "blocks": [
+        {
+          "type": "numbered",
+          "items": [
+            "Pídele a Claude que use **grabaciones de pantalla** tuyas cuando expliques un proceso (la app, la página, el resultado).",
+            "Si no tienes grabación, que busque **imágenes reales en la web**: el logo oficial, el perfil, la noticia, la captura del producto.",
+            "Que guarde **todo** en una carpeta llamada **recursos**, con nombres claros (por ejemplo **perfil-instagram.png**).",
+            "La próxima vez que hables del mismo tema, Claude **reutiliza** lo que ya está en la carpeta. Cada video te cuesta menos."
+          ]
+        },
+        {
+          "type": "snips",
+          "items": [
+            "Usa grabaciones de pantalla o imágenes reales que encuentres en la web. Guárdalas en la carpeta recursos con nombres claros para volver a usarlas."
+          ]
+        },
+        {
+          "type": "tip",
+          "label": "Importante",
+          "text": "Usa imágenes que puedas mostrar: tus propias capturas, logos para hablar de una marca y contenido público. Si una imagen tiene dueño y la vas a usar en un anuncio pagado, consigue una propia."
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Regla 3 de 5 · Imágenes",
+      "title": "No animes ==tus imágenes.==",
+      "lede": "Por alguna razón, a Claude le encanta poner las imágenes flotando encima del video, con esquinas redondeadas, bordes y movimiento. Es la señal número uno de \"video hecho con IA\".",
+      "blocks": [
+        {
+          "type": "table",
+          "cols": [
+            "Elemento",
+            "Evita",
+            "Hazlo así"
+          ],
+          "rows": [
+            [
+              "Formato",
+              "Flotando",
+              "Vertical, a pantalla completa"
+            ],
+            [
+              "Esquinas",
+              "Redondas",
+              "Rectas, sin redondear"
+            ],
+            [
+              "Bordes",
+              "Marco",
+              "Sin borde ni sombra"
+            ],
+            [
+              "Movimiento",
+              "Animada",
+              "Entra con un corte seco"
+            ]
+          ]
+        },
+        {
+          "type": "snips",
+          "items": [
+            "Nunca animes las imágenes ni las superpongas flotando. Ponlas en vertical, a pantalla completa, sin esquinas redondeadas y sin bordes."
+          ]
+        },
+        {
+          "type": "done",
+          "label": "Por qué funciona",
+          "text": "Una imagen a pantalla completa **se siente como un cambio de toma**, igual que en un video editado a mano. Un recuadro flotando se siente como una plantilla."
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Regla 4 de 5 · Cortes",
+      "title": "Corta todo el ==espacio muerto.==",
+      "lede": "Las pausas, respiraciones y \"eehh\" son las que hacen que un video se sienta lento. Yo le pido a Claude que corte **cualquier silencio de más de 0,1 segundos**.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "Silencios de más de **0,1 s** (una décima de segundo): **fuera**.",
+            "Frases repetidas o tomas falsas: se queda **la última toma buena**.",
+            "**Cortes simples**, uno tras otro. **Cero transiciones**: nada de barridos, giros ni fundidos.",
+            "Si un corte queda brusco en la cara, se tapa con un **recurso** (regla 2) o un **zoom** (regla 5)."
+          ]
+        },
+        {
+          "type": "snips",
+          "items": [
+            "Corta cualquier espacio muerto de más de 0,1 segundos. Solo cortes simples, sin transiciones."
+          ]
+        },
+        {
+          "type": "tip",
+          "label": "Si suena atropellado",
+          "text": "0,1 s es agresivo a propósito: así se siente el ritmo de los reels que retienen. Si en tu voz suena muy rápido, súbelo a **0,2 s**, pero nunca dejes pausas largas."
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Regla 5 de 5 · Movimiento",
+      "title": "Movimiento de ==vez en cuando.==",
+      "lede": "Un video con solo tu cara y cortes puede volverse monótono. La solución no es llenarlo de efectos: es meter **animaciones de movimiento** en momentos puntuales.",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            [
+              "Zoom suave",
+              "Acercar la cámara cuando dices **la idea más importante**."
+            ],
+            [
+              "Gráfico animado",
+              "Un ícono o esquema simple que **explica un concepto** (como \"espacio muerto\")."
+            ],
+            [
+              "Número o dato",
+              "Cuando dices una cifra, **que aparezca en grande**."
+            ],
+            [
+              "Cambio de plano",
+              "Alternar entre plano medio y plano cerrado para **romper la toma**."
+            ]
+          ]
+        },
+        {
+          "type": "snips",
+          "items": [
+            "Agrega animaciones de movimiento de vez en cuando, más o menos cada 8 a 12 segundos, para que el video no se vea monótono. Nunca más de una a la vez."
+          ]
+        },
+        {
+          "type": "done",
+          "label": "La medida",
+          "text": "Si cada 8 a 12 segundos pasa algo nuevo en pantalla, vas bien. Si pasa algo cada segundo, **es demasiado** y vuelve a verse a IA."
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "El prompt completo · Copia y pega",
+      "title": "Las 5 reglas ==en un solo prompt.==",
+      "lede": "Este es el prompt con el que edito mis videos. Pégalo en **Claude Code** junto con tu video en bruto, o guárdalo como tus reglas de edición para que Claude lo lea siempre.",
+      "blocks": [
+        {
+          "type": "prompt",
+          "chip": "Prompt maestro",
+          "label": "edicion-sin-basura",
+          "code": "Vas a editar este video vertical para Reels y TikTok: [nombre-del-video.mp4]\nEl tema del video es: [de qué hablo en una frase]\n\nSigue estas 5 reglas sin excepción:\n\n1. TÍTULOS ESTILO TIKTOK\n- Usa una letra sans serif gruesa. Nunca serifas ni cursivas.\n- El gancho de los primeros 3 segundos va arriba, grande y legible en 1 segundo.\n- Los textos en pantalla van sin fondo, o con caja blanca y letra negra, o caja negra y letra blanca.\n- Subtítulos de 2 a 4 palabras a la vez, resaltando la palabra clave.\n\n2. RECURSOS REALES\n- Cuando hable de una herramienta, página o resultado, usa mis grabaciones de pantalla de la carpeta [recursos] o busca imágenes reales en la web.\n- Guarda cada recurso nuevo en la carpeta recursos con un nombre claro para volver a usarlo.\n\n3. IMÁGENES SIN ANIMAR\n- Nunca animes las imágenes ni las pongas flotando encima del video.\n- Van en vertical, a pantalla completa, sin esquinas redondeadas, sin bordes y sin sombras. Entran con un corte seco.\n\n4. CORTES\n- Corta cualquier silencio o espacio muerto de más de 0,1 segundos.\n- Si repito una frase, deja solo la última toma buena.\n- Solo cortes simples. Cero transiciones.\n\n5. MOVIMIENTO\n- Agrega una animación de movimiento cada 8 a 12 segundos: un zoom suave en la idea principal, un gráfico simple que explique un concepto o un dato en grande.\n- Nunca más de una animación a la vez.\n\nAntes de exportar, muéstrame la lista de cortes, textos y recursos que vas a usar, segundo por segundo, y espera mi aprobación."
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Paso a paso · Cómo usarlo",
+      "title": "De video en bruto a ==listo para subir.==",
+      "blocks": [
+        {
+          "type": "numbered",
+          "items": [
+            "Graba tu video **en vertical** y pásalo a tu computador.",
+            "Crea una carpeta para tus videos y, dentro, una carpeta llamada **recursos** con tus grabaciones de pantalla.",
+            "Abre **Claude Code** en esa carpeta. Necesitas un plan **Pro o Max** de Claude: el chat normal no puede cortar ni exportar video.",
+            "Pega el **prompt maestro** y reemplaza lo que está entre **[corchetes]**: el nombre del archivo y el tema.",
+            "Revisa la lista segundo por segundo que te muestra Claude. Pide cambios con frases cortas: **\"quita el zoom del segundo 14\"**.",
+            "Aprueba y deja que exporte. Mira el video completo **una vez con sonido y otra sin sonido** antes de publicar."
+          ]
+        },
+        {
+          "type": "tip",
+          "label": "Para no pegarlo cada vez",
+          "text": "Pídele a Claude: **\"Guarda estas 5 reglas como mis reglas de edición y úsalas en todos mis videos\"**. Así las lee solo y tú únicamente le pasas el video y el tema."
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Antes de publicar · Revisión",
+      "title": "La prueba de los ==5 segundos.==",
+      "lede": "Pausa tu video en 5 momentos al azar. En cada pausa, revisa esta lista. Si todo se cumple, nadie va a pensar que lo hizo una IA.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "Los títulos son **sans serif gruesa**, sin cursivas.",
+            "Los textos están **sin fondo** o en **caja blanca o negra**.",
+            "Las imágenes están **a pantalla completa**, sin bordes ni esquinas redondeadas.",
+            "Ninguna imagen **flota ni se desliza** sola.",
+            "No hay **silencios** ni frases repetidas.",
+            "No hay **transiciones** entre cortes.",
+            "Pasa algo nuevo en pantalla **cada 8 a 12 segundos**, no cada segundo.",
+            "Los recursos muestran **lo real**: tu pantalla, el perfil, el resultado."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Dudas · Preguntas frecuentes",
+      "title": "Lo que más ==me preguntan.==",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            [
+              "¿Funciona en el chat normal de Claude?",
+              "El chat puede ayudarte a **planear** la edición (cortes, textos, recursos), pero para cortar y exportar el video necesitas **Claude Code** en tu computador."
+            ],
+            [
+              "¿Necesito saber programar?",
+              "No. Claude escribe y ejecuta todo. Tú solo **apruebas** los permisos que te pide y revisas la lista de cortes."
+            ],
+            [
+              "¿Sirve si edito en CapCut o Premiere?",
+              "Sí. Las 5 reglas son de **criterio**, no de herramienta. Úsalas como checklist mientras editas a mano, o pídele a Claude solo la lista de cortes y aplícala tú."
+            ],
+            [
+              "¿Y si Claude no respeta una regla?",
+              "Díselo directo: **\"Rompiste la regla 3, las imágenes van sin bordes\"**. Corrige y, si le pediste guardar las reglas, la próxima vez lo hace bien."
+            ],
+            [
+              "¿0,1 segundos no es demasiado?",
+              "Es agresivo a propósito. Si tu voz suena atropellada, súbelo a **0,2 s**. Lo importante es que no queden pausas largas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "taller-presencial.jpg"
+    }
+  ]
+}
