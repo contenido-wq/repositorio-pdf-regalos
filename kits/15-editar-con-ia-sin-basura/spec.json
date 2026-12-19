@@ -5,38 +5,8 @@
   "link": "https://jheitrujillo.com/pv-bio-ig/?utm_source=pdf&utm_medium=lead_magnet&utm_campaign=editar-con-ia-sin-basura",
   "pages": [
     {
-      "type": "cover",
-      "kicker": "Kit gratis · Edición con IA",
-      "title": "Edita con IA",
-      "title_italic": "sin que parezca basura.",
-      "subtitle": "Las **5 reglas** que le doy a Claude para que mis videos no se vean hechos por una máquina, y el **prompt completo** para que las uses hoy mismo.",
-      "hero": {
-        "tag": "Claude / Edición de video",
-        "pre": "Le pedí a Claude 5 cosas.",
-        "big": "Y dejó de",
-        "italic": "verse a IA.",
-        "side": [
-          "Sin plantillas.",
-          "Sin transiciones."
-        ],
-        "before": "Antes · Genérico",
-        "after": "Después · Tu estilo",
-        "arrow": "5 reglas",
-        "button": "Ver las 5 reglas →"
-      },
-      "blocks": [
-        {
-          "type": "badges",
-          "items": [
-            "Títulos",
-            "Recursos",
-            "Imágenes",
-            "Cortes",
-            "Movimiento"
-          ],
-          "solid": 4
-        }
-      ]
+      "type": "image",
+      "src": "portada-pdf.jpg"
     },
     {
       "type": "content",
