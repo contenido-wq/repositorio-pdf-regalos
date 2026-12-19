@@ -197,3 +197,8 @@ h1.title .em { font-size: 1.22em; }
   color: #00152A; font-weight: 800; font-size: 23px; letter-spacing: -.01em; padding: 26px 20px; border-radius: 20px;
   box-shadow: 0 0 0 4px rgba(255,122,26,.25), 0 18px 50px rgba(255,106,15,.55); }
 .fnote { font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #7E898A; margin-top: 18px; }
+
+/* Imagen dentro de una página (bloque "img") */
+.fig { margin: 0 auto 22px; }
+.fig img { display: block; width: 100%; border-radius: 16px; border: 1px solid var(--line-dark); }
+.fig figcaption { margin-top: 9px; text-align: center; font-size: 13.5px; line-height: 1.45; color: var(--muted); }

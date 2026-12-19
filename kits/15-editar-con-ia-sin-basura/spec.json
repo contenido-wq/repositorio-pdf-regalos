@@ -15,6 +15,12 @@
       "lede": "Claude edita rápido, pero si no le das reglas, usa siempre las mismas decisiones por defecto. Esas decisiones son las que hacen que la gente diga \"esto lo hizo una IA\" y pase de largo en los primeros 2 segundos.",
       "blocks": [
         {
+          "type": "img",
+          "src": "img/ejemplo-basura-vs-edicion.jpg",
+          "caption": "En mi video: a la izquierda, edición genérica con IA. A la derecha, con las 5 reglas.",
+          "width": 72
+        },
+        {
           "type": "grid",
           "items": [
             [
@@ -57,6 +63,10 @@
       "lede": "El texto en pantalla es lo primero que la gente lee, incluso con el sonido apagado. Tiene que verse **nativo de la red**, no como un diseño de Canva.",
       "blocks": [
         {
+          "type": "img",
+          "src": "img/r1-titulos.jpg"
+        },
+        {
           "type": "checklist",
           "items": [
             "Letra **sans serif gruesa** (tipo la de TikTok o Instagram). **Nunca serifas ni cursivas.**",
@@ -84,6 +94,12 @@
       "title": "Muestra lo ==real.==",
       "lede": "Cuando hablas de una herramienta, un perfil o un resultado, la gente quiere **verlo**. Una grabación de pantalla vale más que cualquier gráfico bonito.",
       "blocks": [
+        {
+          "type": "img",
+          "src": "img/r2-recursos.jpg",
+          "caption": "Así se ve en mi video: los recursos quedan guardados en una carpeta para volver a usarlos.",
+          "width": 60
+        },
         {
           "type": "numbered",
           "items": [
@@ -113,34 +129,8 @@
       "lede": "Por alguna razón, a Claude le encanta poner las imágenes flotando encima del video, con esquinas redondeadas, bordes y movimiento. Es la señal número uno de \"video hecho con IA\".",
       "blocks": [
         {
-          "type": "table",
-          "cols": [
-            "Elemento",
-            "Evita",
-            "Hazlo así"
-          ],
-          "rows": [
-            [
-              "Formato",
-              "Flotando",
-              "Vertical, a pantalla completa"
-            ],
-            [
-              "Esquinas",
-              "Redondas",
-              "Rectas, sin redondear"
-            ],
-            [
-              "Bordes",
-              "Marco",
-              "Sin borde ni sombra"
-            ],
-            [
-              "Movimiento",
-              "Animada",
-              "Entra con un corte seco"
-            ]
-          ]
+          "type": "img",
+          "src": "img/r3-imagenes.jpg"
         },
         {
           "type": "snips",
@@ -161,6 +151,12 @@
       "title": "Corta todo el ==espacio muerto.==",
       "lede": "Las pausas, respiraciones y \"eehh\" son las que hacen que un video se sienta lento. Yo le pido a Claude que corte **cualquier silencio de más de 0,1 segundos**.",
       "blocks": [
+        {
+          "type": "img",
+          "src": "img/r4-cortes.jpg",
+          "caption": "Cada bloque es una frase. Los espacios entre bloques son los silencios que Claude corta.",
+          "width": 62
+        },
         {
           "type": "checklist",
           "items": [
@@ -225,6 +221,56 @@
     },
     {
       "type": "content",
+      "kicker": "Paso 1 de 4 · Instala Claude Code",
+      "title": "Instálalo ==una sola vez.==",
+      "lede": "Claude Code es la versión de Claude que trabaja **dentro de tu computador**: puede abrir tu video, cortarlo y exportarlo. Se instala con una línea y no necesitas saber programar.",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "img/paso1-instala.jpg"
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "En **Mac**: abre la app **Terminal** (búscala con Cmd + Espacio). En **Windows**: abre **PowerShell** desde el menú Inicio.",
+            "Copia la línea de instalación de la imagen, pégala y presiona **Enter**. Espera a que diga que quedó instalado.",
+            "Escribe **claude --version** y presiona Enter. Si te responde, ya está listo."
+          ]
+        },
+        {
+          "type": "tip",
+          "label": "Qué necesitas",
+          "text": "Una cuenta de Claude con plan **Pro o Max**. El chat normal de claude.ai no puede cortar ni exportar video: para eso es Claude Code."
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Paso 2 de 4 · Prepara tu carpeta",
+      "title": "Tu video y tus recursos ==en un solo lugar.==",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "img/paso2-carpeta.jpg"
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "En **Documentos**, crea una carpeta llamada **Mis videos**.",
+            "Dentro, crea otra carpeta llamada **recursos** y guarda ahí tus capturas y grabaciones de pantalla.",
+            "Pasa tu video grabado **en vertical** a **Mis videos**. Ponle un nombre simple, como **video-bruto.mp4**.",
+            "En la Terminal escribe **cd Documentos/\"Mis videos\"**, presiona Enter, escribe **claude** y presiona Enter otra vez."
+          ]
+        },
+        {
+          "type": "done",
+          "label": "Listo cuando",
+          "text": "Claude Code abre y te muestra que está trabajando en la carpeta **Mis videos**. La primera vez te pide iniciar sesión con tu cuenta de Claude."
+        }
+      ]
+    },
+    {
+      "type": "content",
       "kicker": "El prompt completo · Copia y pega",
       "title": "Las 5 reglas ==en un solo prompt.==",
       "lede": "Este es el prompt con el que edito mis videos. Pégalo en **Claude Code** junto con tu video en bruto, o guárdalo como tus reglas de edición para que Claude lo lea siempre.",
@@ -240,24 +286,45 @@
     },
     {
       "type": "content",
-      "kicker": "Paso a paso · Cómo usarlo",
-      "title": "De video en bruto a ==listo para subir.==",
+      "kicker": "Paso 3 de 4 · Pega el prompt",
+      "title": "Dile a Claude ==qué hacer.==",
       "blocks": [
+        {
+          "type": "img",
+          "src": "img/paso3-pega.jpg"
+        },
         {
           "type": "numbered",
           "items": [
-            "Graba tu video **en vertical** y pásalo a tu computador.",
-            "Crea una carpeta para tus videos y, dentro, una carpeta llamada **recursos** con tus grabaciones de pantalla.",
-            "Abre **Claude Code** en esa carpeta. Necesitas un plan **Pro o Max** de Claude: el chat normal no puede cortar ni exportar video.",
-            "Pega el **prompt maestro** y reemplaza lo que está entre **[corchetes]**: el nombre del archivo y el tema.",
-            "Revisa la lista segundo por segundo que te muestra Claude. Pide cambios con frases cortas: **\"quita el zoom del segundo 14\"**.",
-            "Aprueba y deja que exporte. Mira el video completo **una vez con sonido y otra sin sonido** antes de publicar."
+            "Copia el **prompt maestro** de la página anterior.",
+            "Pégalo en Claude Code y cambia lo que está entre **[corchetes]**: el nombre de tu archivo y el tema del video.",
+            "Presiona **Enter**. Claude transcribe tu video, busca los silencios y arma el plan. Si te pide permiso para instalar o ejecutar algo, **apruébalo**: es normal."
           ]
         },
         {
           "type": "tip",
           "label": "Para no pegarlo cada vez",
-          "text": "Pídele a Claude: **\"Guarda estas 5 reglas como mis reglas de edición y úsalas en todos mis videos\"**. Así las lee solo y tú únicamente le pasas el video y el tema."
+          "text": "Dile: **\"Guarda estas 5 reglas como mis reglas de edición y úsalas en todos mis videos\"**. La próxima vez solo le pasas el video y el tema."
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Paso 4 de 4 · Revisa y aprueba",
+      "title": "Tú decides ==antes de exportar.==",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "img/paso4-revisa.jpg"
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Lee el plan **segundo por segundo**: cortes, textos y recursos.",
+            "Pide cambios con frases cortas: **\"quita el zoom del 0:14\"**, **\"pon el gancho en caja blanca\"**.",
+            "Cuando te guste, escribe **\"exporta\"**. El video final queda en tu carpeta **Mis videos**.",
+            "Míralo **una vez con sonido y otra sin sonido** antes de publicarlo."
+          ]
         }
       ]
     },
@@ -332,7 +399,8 @@
       "price_note": "Pago único",
       "button": "Quiero el Mapa por $9 →",
       "note": "Toca el botón para comprarlo",
-      "image": "mapa-visibilidad.jpg"
+      "image": "mapa-visibilidad.jpg",
+      "fondo": "venta"
     }
   ],
   "fondos": [

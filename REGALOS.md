@@ -23,4 +23,4 @@ Cada PDF regalo lleva un número consecutivo. El siguiente regalo es el **#16**.
 | 12 | Clientes que Vuelven | 2026-12-08 | [Clientes_Que_Vuelven_Jhei.pdf](https://drive.google.com/file/d/1Jx9MikFxfmdl91yVTEHauyLO1Lo2fZ3Q/view) |
 | 13 | Fórmula Viral en 8 Pasos | 2026-12-12 | [Formula_Viral_8_Pasos_Jhei_animado.pdf](https://drive.google.com/file/d/1ic8vUrNORs2Dl81R-BAHLTtflRJhCHbZ/view) |
 | 14 | Tu Editor de Video con Claude Code | 2026-12-16 | [14_Editor_de_Video_Claude_Code_Jhei.pdf](https://drive.google.com/file/d/1uAw0rrGDdij2IY4Ho_2gf5tYeHJzWexO/view) |
-| 15 | Edita con IA sin que parezca basura | 2026-12-19 | [15_Edita_con_IA_sin_que_Parezca_Basura_Jhei.pdf](https://drive.google.com/file/d/1epPwuWxTLlYI54ANSu28L9JHNcWQSKYC/view) |
+| 15 | Edita con IA sin que parezca basura | 2026-12-19 | [15_Edita_con_IA_sin_que_Parezca_Basura_Jhei.pdf](https://drive.google.com/file/d/1Xf9vuqbt3DtOt6kycVb5m8PJ-gUqxOEB/view) |

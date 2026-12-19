@@ -68,6 +68,7 @@ Marcado en textos: `==palabras==` → serif cursiva naranja (una por titular, al
 **Bloques**
 | type | campos | uso |
 |---|---|---|
+| `img` | src, caption, width (% opcional) | imagen dentro de la página: paso a paso, captura o ejemplo antes/después |
 | `lede` | text | párrafo gris |
 | `numbered` | items | pasos 1-2-3 con círculo naranja |
 | `checklist` | items | casillas |
@@ -85,6 +86,8 @@ Marcado en textos: `==palabras==` → serif cursiva naranja (una por titular, al
 | `footer` | credit, button | pie con foto y "Sigue a @jheitrujillob" |
 
 ## Reglas
+- **Con imágenes, no solo texto.** Un PDF de puro texto cansa. Cada regla o paso importante lleva una imagen (bloque `img`): frames del video de Jhei (ffmpeg), comparaciones "Evita / Así sí" en dos celulares, y mockups del paso a paso (Terminal, carpeta, Claude Code con el prompt pegado, el plan para aprobar) hechos en HTML y capturados con Playwright a 1336 px de ancho, JPEG de menos de 200 KB. Si es para principiantes, incluye las páginas "Paso 1 de 4 · Instala", "Paso 2 · Prepara tu carpeta", "Paso 3 · Pega el prompt", "Paso 4 · Revisa y aprueba". En los mockups no inventes mensajes de salida de un programa: usa comentarios ("# espera a que termine"). Guarda el script que genera las imágenes en `kits/NN/img/`.
+- **Hoja final de venta en beige** (`"fondo": "venta"` en la página `final`): fondo crema, texto casi negro, naranja de producto, con la portada del producto arriba (`image`). Úsala cuando el cierre venda un producto con portada propia (ej. El Mapa de la Visibilidad).
 - **Compatibilidad iPhone / Mac (obligatoria).** El visor de PDF de Apple dibuja como rectángulos sólidos las capas con transparencia que Chromium crea al exportar. En el CSS nunca uses `text-shadow`, `box-shadow` con blur, `filter`, `backdrop-filter`, `mix-blend-mode` ni degradados con `transparent` o `rgba()`. El "brillo" se hace con bordes sólidos (`outline`) y degradados 100% opacos. Si una foto necesita desvanecido o gris, se pinta dentro de la imagen con Pillow (el script ya lo hace con la foto final y el "antes"). `compat-pdf.css` anula todo esto aunque un tema lo traiga, y `build_pdf.py` verifica el resultado.
 - **Imágenes de menos de 200 KB**, cada una. El script comprime a JPEG automáticamente; si entregas una portada aparte, déjala en JPEG de 1080 px de ancho, calidad 70–80.
 - **Botones**: todos van centrados y clicables con el `link` del spec. Por defecto: https://jheitrujillo.com/pv-bio-ig con UTM `utm_source=pdf&utm_medium=lead_magnet&utm_campaign=<nombre>`.

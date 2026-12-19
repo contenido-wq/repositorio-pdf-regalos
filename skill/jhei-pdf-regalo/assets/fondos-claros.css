@@ -70,3 +70,24 @@
 /* Prompt: la ventana se queda oscura; solo se suaviza el borde exterior */
 .page.f-claro .card.term { outline: none; border-color: var(--fink); }
 .page.f-claro .card.term pre b, .page.f-claro .card.term .path b { color: #FFFFFF; }
+
+/* Imágenes */
+.page.f-claro .fig img { border-color: var(--fline); }
+.page.f-claro .fig figcaption { color: var(--fmuted); }
+
+/* Hoja final de venta en beige ("fondo": "venta"): limpia, como la portada de un producto
+   negro + crema + naranja (ej. El Mapa de la Visibilidad). */
+.page.final.f-venta { background: #F4ECDD; color: #1C1410; }
+.page.final.f-venta .fphoto.full img { border-bottom: 4px solid #F2590C; }
+.page.final.f-venta .fbadge { background: #1C1410; color: #F4ECDD; outline: none; border: none; }
+.page.final.f-venta .ftitle { color: #1C1410; }
+.page.final.f-venta .ftitle .it { color: #F2590C; }
+.page.final.f-venta .ftext { color: #4A3F36; }
+.page.final.f-venta .ftext b { color: #1C1410; }
+.page.final.f-venta .fb { background: #FFFDF8; color: #3A2F27; border: 1px solid #E5D8C3; }
+.page.final.f-venta .fb b { color: #1C1410; }
+.page.final.f-venta .fb .ck { background: #F2590C; color: #FFFFFF; }
+.page.final.f-venta .fprice .amt { color: #1C1410; }
+.page.final.f-venta .fprice .pn { color: #6B5E52; }
+.page.final.f-venta .bigbtn { background: #F2590C; color: #FFFFFF; outline: 4px solid #F7C9A8; border: none; }
+.page.final.f-venta .fnote { color: #8A7C6E; }

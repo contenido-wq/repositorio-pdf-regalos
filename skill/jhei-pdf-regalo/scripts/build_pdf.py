@@ -122,6 +122,11 @@ def pre_block(code):
 
 def block(b, ctx):
     t = b["type"]
+    if t == "img":
+        # Imagen dentro de una página: captura, paso a paso o ejemplo antes/después.
+        cap = f'<figcaption>{md(b["caption"])}</figcaption>' if b.get("caption") else ""
+        w = f' style="width:{int(b["width"])}%"' if b.get("width") else ""
+        return f'<figure class="fig"{w}><img src="{data_uri(b["src"])}">{cap}</figure>'
     if t == "lede":
         return f'<p class="lede">{md(b["text"])}</p>'
     if t == "checklist":
@@ -254,7 +259,8 @@ def final(p, ctx):
         badge_in = ""
     price = (f'<div class="fprice"><span class="amt">{md(p["price"])}</span>'
              f'<span class="pn">{md(p.get("price_note", ""))}</span></div>') if p.get("price") else ""
-    return f'''<section class="page final">
+    venta = f" f-{p['fondo']}" if p.get("fondo") else ""
+    return f'''<section class="page final{venta}">
   <a class="whole" href="{href}" aria-label="{html.escape(p["button"])}"></a>
   {top}
   <div class="fbody">{badge_in}
