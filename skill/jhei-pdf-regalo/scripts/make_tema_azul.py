@@ -10,7 +10,7 @@ from pathlib import Path
 
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
 KEEP = {"FF5F57", "FEBC2E", "28C840"}          # semáforo de la ventana
-CIAN, MARINO = 192 / 360, 218 / 360             # acentos claros / fondos oscuros
+CIAN, MARINO = 184 / 360, 210 / 360             # cian eléctrico #01EEFD / azul marino #00172E (colores de la portada)
 
 
 def azul(hexs):
@@ -20,9 +20,13 @@ def azul(hexs):
     h, l, s = colorsys.rgb_to_hls(r, g, b)
     if s < 0.03:
         return hexs
-    h = CIAN if l > 0.38 else MARINO
     if l > 0.38:
-        s = min(1, s * 1.05)
+        h, s = CIAN, min(1, s * 1.05)
+    else:
+        # fondos y tarjetas: azul marino saturado y un poco más claro, como el fondo de la portada
+        h, s = MARINO, min(1, s + 0.75)
+        if l < 0.2:
+            l = l * 1.6 + 0.025
     r, g, b = colorsys.hls_to_rgb(h, l, s)
     return "".join(f"{round(c * 255):02X}" for c in (r, g, b))
 

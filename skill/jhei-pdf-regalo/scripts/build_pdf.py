@@ -22,7 +22,7 @@ PAGE_H = 1280
 MAX_H = 1500
 MAX_IMG = 200 * 1024
 TEMAS = {"portada": ("tema-portada.css", (12, 9, 8)), "negro": (None, (10, 10, 10)), "claro": ("tema-claro.css", (250, 247, 242)),
-         "azul": ("tema-azul.css", (8, 9, 12))}
+         "azul": ("tema-azul.css", (1, 22, 44))}
 PF = ("portada", "azul")  # temas con estructura de portada (esquinas, ventana de Claude Code, placas)
 TEMA = "portada"
 

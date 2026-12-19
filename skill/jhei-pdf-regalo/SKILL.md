@@ -21,7 +21,7 @@ van incrustadas. Nunca uses emojis ni ilustraciones de personas: la cara siempre
 | `portada` (por defecto) | negro cálido con brillo naranja, títulos en MAYÚSCULA + cursiva naranja subrayada, placas con borde naranja, prompts en ventana tipo Claude Code, esquinas de visor | todos los PDF salvo que Jhei pida otro |
 | `negro` | plantilla original: negro, tarjetas de prompt tipo papel | si pide "el estilo de antes" |
 | `claro` | fondo crema, texto casi negro, acentos naranja | si pide fondo blanco o claro |
-| `azul` | igual que `portada` pero en negro azulado con acentos cian (#1AD1FF) | cuando la portada diseñada de Jhei es azul: el PDF debe combinar con su portada |
+| `azul` | igual que `portada` pero en azul marino (#01162C, como el fondo de la portada azul) con acentos cian eléctrico (#1AF0FF) | cuando la portada diseñada de Jhei es azul: el PDF debe combinar con su portada |
 
 Se elige con `--tema=portada|negro|claro|azul` o con `"tema"` en el spec.
 
