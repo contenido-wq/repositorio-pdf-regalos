@@ -315,8 +315,24 @@
       ]
     },
     {
-      "type": "image",
-      "src": "taller-presencial-azul.jpg"
+      "type": "final",
+      "link": "https://app.wemany.com/pay/7fQOVcr80jQneTBD",
+      "kicker": "Siguiente paso · Mapa de Visibilidad",
+      "title": "¿Publicas y nadie te ve?",
+      "title_italic": "Te doy el mapa.",
+      "text": "Ya sabes editar sin que parezca hecho con IA. Ahora falta que **te vean**. No es tu producto: es que nadie sabe que existes. **El Mapa de Visibilidad** es el paso a paso para que tu negocio aparezca en Instagram y TikTok en 7 días.",
+      "bullets": [
+        "Un **perfil que se entiende** en 3 segundos",
+        "**Aparecer** cuando buscan lo que vendes",
+        "**Historias** que generan confianza",
+        "**Videos que llegan** a gente que no te sigue",
+        "Un **plan claro** para cada día"
+      ],
+      "price": "$9 USD",
+      "price_note": "Pago único",
+      "button": "Quiero el Mapa por $9 →",
+      "note": "Toca el botón para comprarlo",
+      "photo": "jhei-final.jpg"
     }
   ],
   "fondos": [

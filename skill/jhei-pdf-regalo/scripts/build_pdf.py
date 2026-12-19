@@ -214,7 +214,7 @@ def cover(p, ctx):
 
 def image_page(p, ctx):
     """Imagen a todo el ancho (por ejemplo, una portada diseñada aparte), clicable al link."""
-    href = html.escape(ctx.get("link") or "#")
+    href = html.escape(p.get("link") or ctx.get("link") or "#")
     return f'<section class="page img"><a href="{href}"><img src="{data_uri(p["src"])}"></a></section>'
 
 
@@ -238,14 +238,16 @@ def content(p, ctx):
 
 
 def final(p, ctx):
-    """Última hoja: una sola acción. Foto grande, oferta, un botón gigante y toda la hoja clicable."""
-    href = html.escape(ctx.get("link") or "#")
+    """Última hoja: una sola acción. Foto grande, oferta, un botón gigante y toda la hoja clicable.
+    "link" en la página (por ejemplo, un link de pago) reemplaza el link general del spec.
+    "photo" en la página usa otra foto (horizontal, la cara en la mitad de arriba) solo para esta hoja."""
+    href = html.escape(p.get("link") or ctx.get("link") or "#")
     bullets = "".join(f'<div class="fb"><span class="ck">✓</span><span>{md(b)}</span></div>' for b in p.get("bullets", []))
     price = (f'<div class="fprice"><span class="amt">{md(p["price"])}</span>'
              f'<span class="pn">{md(p.get("price_note", ""))}</span></div>') if p.get("price") else ""
     return f'''<section class="page final">
   <a class="whole" href="{href}" aria-label="{html.escape(p["button"])}"></a>
-  <div class="fphoto"><img src="{ctx["photo_fade"]}">
+  <div class="fphoto"><img src="{fade_uri(p["photo"], ctx["bg"]) if p.get("photo") else ctx["photo_fade"]}">
     {f'<div class="fbadge">{md(p["kicker"])}</div>' if p.get("kicker") else ""}</div>
   <div class="fbody">
     <div class="ftitle">{md(p["title"])}<span class="it">{md(p.get("title_italic", ""))}</span></div>
@@ -287,7 +289,7 @@ def main():
     author.update(spec.get("author", {}))
     photo = spec.get("photo", "jhei.jpg")
     ctx = {"author": author, "photo": data_uri(photo), "photo_gray": gray_uri(photo),
-           "photo_fade": fade_uri(photo, bg), "link": spec.get("link"), "fondos_ciclo": spec.get("fondos")}
+           "photo_fade": fade_uri(photo, bg), "link": spec.get("link"), "fondos_ciclo": spec.get("fondos"), "bg": bg}
     render = {"cover": cover, "final": final, "image": image_page}
     pages = "".join(render.get(p["type"], content)(p, ctx) for p in spec["pages"])
     css = f'<link rel="stylesheet" href="{"jhei-azul.css" if TEMA == "azul" else "jhei.css"}">'

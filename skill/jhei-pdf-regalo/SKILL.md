@@ -63,7 +63,7 @@ Marcado en textos: `==palabras==` → serif cursiva naranja (una por titular, al
 - `cover`: `kicker`, `title`, `title_italic`, `subtitle`, `hero` (opcional) y `blocks`. `hero`: `tag`, `pre`, `big`, `italic`, `side` (2 líneas), `before`, `after`, `arrow`, `button`, `over`. La foto "antes" se convierte a gris automáticamente.
 - `image`: `src` — imagen a todo el ancho y clicable al link. Úsala cuando Jhei entregue una portada diseñada aparte: va como página 1 en lugar de `cover`.
 - `content`: `kicker` (en tema portada, separa con `·` y sale en placa), `dot`, `title`, `lede`, `dense`, `blocks`.
-- `final`: **última hoja obligatoria** (ver reglas).
+- `final`: **última hoja obligatoria** (ver reglas). Campos: `kicker`, `title`, `title_italic`, `text`, `bullets`, `price`, `price_note`, `button`, `note`. Opcionales: `link` (por ejemplo, el link de pago del producto; reemplaza el link general) y `photo` (foto horizontal con la cara en la mitad de arriba, solo para esta hoja).
 
 **Bloques**
 | type | campos | uso |
