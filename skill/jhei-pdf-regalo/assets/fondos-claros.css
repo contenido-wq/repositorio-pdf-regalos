@@ -1,0 +1,72 @@
+/* Fondos claros por página para los temas con estructura de portada (portada y azul).
+   Se activan con "fondo": "beige" | "celeste" | "beige-celeste" en una página, o con
+   "fondos": ["beige", "celeste", ...] en el spec para alternarlos.
+   Objetivo: que el PDF descanse la vista. Texto en tinta azul marino, acentos en un
+   azul/cian más profundo (el cian eléctrico no se lee sobre claro). Todo opaco: sin
+   rgba, sin sombras con blur, para que se vea bien en iPhone y Mac.
+   La ventana de Claude Code (prompt) se queda oscura a propósito: resalta como en una pantalla. */
+
+.page.f-beige         { --fbg: #F6F0E6; --fcard: #FFFFFF; --fline: #E4D9C8; --fsoft: #EFE6D8; }
+.page.f-celeste       { --fbg: #E7F3FA; --fcard: #FFFFFF; --fline: #C7E0EE; --fsoft: #D6EAF5; }
+.page.f-beige-celeste { --fbg: #F6F0E6; --fcard: #E7F3FA; --fline: #C7E0EE; --fsoft: #D6EAF5; }
+.page.f-claro { --fink: #0B1F3A; --ftext: #2A3A50; --fmuted: #5A6A7E; --facc: #0784B5; --facc2: #00A9D6; color: var(--fink); }
+
+/* Página */
+.page.pf.f-claro { background: var(--fbg); }
+.page.pf.f-claro::after { background:
+    linear-gradient(var(--fink), var(--fink)) left top / 30px 2px no-repeat,
+    linear-gradient(var(--fink), var(--fink)) left top / 2px 30px no-repeat,
+    linear-gradient(var(--fink), var(--fink)) right top / 30px 2px no-repeat,
+    linear-gradient(var(--fink), var(--fink)) right top / 2px 30px no-repeat; opacity: 1; }
+
+/* Kicker */
+.page.f-claro .kwrap::before, .page.f-claro .kwrap::after { background: var(--fline); }
+.page.f-claro .kplate { background: var(--fink); color: #FFFFFF; border-color: var(--fink); outline: none; }
+.page.f-claro .kplate .sep { color: var(--facc2); }
+
+/* Títulos */
+.page.f-claro h1.title { color: var(--fink); }
+.page.f-claro h1.title .em { color: var(--facc); }
+.page.f-claro h1.title .em::after {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 12' preserveAspectRatio='none'%3E%3Cpath d='M3 8 C 80 2, 190 2, 297 6' stroke='%2300A9D6' stroke-width='3.2' fill='none' stroke-linecap='round'/%3E%3Cpath d='M40 11 C 120 6, 210 6, 280 9' stroke='%2300A9D6' stroke-width='1.6' fill='none' stroke-linecap='round' opacity='.7'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
+.page.f-claro .lede { color: var(--ftext); }
+.page.f-claro b, .page.f-claro strong, .page.f-claro .lede b { color: var(--fink); }
+
+/* Listas */
+.page.f-claro .numbered li { color: var(--ftext); }
+.page.f-claro .numbered .n { background: var(--fink); color: #FFFFFF; outline: none; }
+.page.f-claro .checklist li { color: var(--ftext); }
+.page.f-claro .checklist li::before { background: var(--fcard); border: 1.5px solid var(--facc); }
+
+/* Cajas */
+.page.f-claro .note.paper { background: var(--fcard); color: var(--ftext); border: 1.5px solid var(--facc); outline: none; }
+.page.f-claro .note.paper .lbl { color: var(--facc); }
+.page.f-claro .note.dark { background: var(--fcard); color: var(--ftext); border: 1px solid var(--fline); border-left: 3px solid var(--facc); }
+.page.f-claro .note.dark .lbl { color: var(--facc); }
+.page.f-claro .snip { background: var(--fcard); color: var(--ftext); border-color: var(--facc2); }
+
+/* Tabla */
+.page.f-claro .table { background: var(--fcard); border: 1.5px solid var(--fline); outline: none; }
+.page.f-claro .table .row { border-color: var(--fline); }
+.page.f-claro .table .row.th { color: var(--facc); }
+.page.f-claro .table .say { color: var(--fink); }
+.page.f-claro .table .at { background: var(--fink); color: #FFFFFF; }
+.page.f-claro .table .what { color: var(--ftext); }
+
+/* Insignias, tarjetas, preguntas, flujo */
+.page.f-claro .badge { background: var(--fcard); color: var(--fink); border-color: var(--fink); outline: none; }
+.page.f-claro .badge.solid { background: var(--fink); color: #FFFFFF; }
+.page.f-claro .gcell, .page.f-claro .fq { background: var(--fcard); border-color: var(--fline); }
+.page.f-claro .gcell .gt, .page.f-claro .fq .q { color: var(--fink); }
+.page.f-claro .gcell .gt::before { background: var(--facc2); }
+.page.f-claro .gcell .gd, .page.f-claro .fq .a { color: var(--ftext); }
+.page.f-claro .fq .q::before { color: var(--facc); }
+.page.f-claro .fstep { background: var(--fcard); border-color: var(--facc); outline: none; }
+.page.f-claro .fstep .fn { color: var(--facc); }
+.page.f-claro .fstep .ft { color: var(--fink); }
+.page.f-claro .fstep .fd { color: var(--ftext); }
+.page.f-claro .farrow { color: var(--facc); }
+
+/* Prompt: la ventana se queda oscura; solo se suaviza el borde exterior */
+.page.f-claro .card.term { outline: none; border-color: var(--fink); }
+.page.f-claro .card.term pre b, .page.f-claro .card.term .path b { color: #FFFFFF; }

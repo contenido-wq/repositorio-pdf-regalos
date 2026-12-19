@@ -23,6 +23,7 @@ MAX_H = 1500
 MAX_IMG = 200 * 1024
 TEMAS = {"portada": ("tema-portada.css", (12, 9, 8)), "negro": (None, (10, 10, 10)), "claro": ("tema-claro.css", (250, 247, 242)),
          "azul": ("tema-azul.css", (1, 22, 44))}
+FONDOS_CLAROS = ("beige", "celeste", "beige-celeste")  # fondos claros por página (temas con estructura de portada)
 PF = ("portada", "azul")  # temas con estructura de portada (esquinas, ventana de Claude Code, placas)
 TEMA = "portada"
 
@@ -221,7 +222,14 @@ def content(p, ctx):
     lede = f'<p class="lede">{md(p["lede"])}</p>' if p.get("lede") else ""
     dense = " dense" if p.get("dense") else ""
     pf = " pf" if TEMA in PF else ""
-    return f'''<section class="page{dense}{pf}">
+    # Fondo de la página: "fondo" en la página, o el ciclo "fondos" del spec (ej. ["beige", "celeste"]).
+    fondo = p.get("fondo")
+    ciclo = ctx.get("fondos_ciclo")
+    if ciclo and not fondo:
+        i = ctx.setdefault("_i", 0)
+        fondo, ctx["_i"] = ciclo[i % len(ciclo)], i + 1
+    fcls = f" f-{fondo}" + (" f-claro" if fondo in FONDOS_CLAROS else "") if fondo and fondo != "oscuro" else ""
+    return f'''<section class="page{dense}{pf}{fcls}">
   {kicker(p.get("kicker"), dot=p.get("dot", False), accent=p.get("dot", False))}
   <h1 class="title">{md(p["title"])}</h1>
   {lede}
@@ -279,12 +287,14 @@ def main():
     author.update(spec.get("author", {}))
     photo = spec.get("photo", "jhei.jpg")
     ctx = {"author": author, "photo": data_uri(photo), "photo_gray": gray_uri(photo),
-           "photo_fade": fade_uri(photo, bg), "link": spec.get("link")}
+           "photo_fade": fade_uri(photo, bg), "link": spec.get("link"), "fondos_ciclo": spec.get("fondos")}
     render = {"cover": cover, "final": final, "image": image_page}
     pages = "".join(render.get(p["type"], content)(p, ctx) for p in spec["pages"])
     css = f'<link rel="stylesheet" href="{"jhei-azul.css" if TEMA == "azul" else "jhei.css"}">'
     if tema_css:
         css += f'<link rel="stylesheet" href="{tema_css}">'
+    if TEMA in PF:
+        css += '<link rel="stylesheet" href="fondos-claros.css">'
     css += '<link rel="stylesheet" href="compat-pdf.css">'
     doc = f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>{html.escape(spec["title"])}</title>
 <base href="{ASSETS.as_uri()}/">{css}</head><body>{pages}</body></html>'''
