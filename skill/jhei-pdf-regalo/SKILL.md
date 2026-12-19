@@ -27,6 +27,8 @@ Se elige con `--tema=portada|negro|claro|azul` o con `"tema"` en el spec.
 
 **El PDF combina con la portada.** Si Jhei entrega una portada diseñada, mira su color dominante: naranja → `portada`, azul → `azul`. La foto de las páginas interiores (`photo` en el spec) sale de esa misma portada: recórtala (cara y pecho, sin tarjetas flotantes) y guárdala en la carpeta del kit. La imagen de cierre (por ejemplo, la invitación al taller) también va en el color del tema.
 
+**Fondos que alternan (para descansar la vista).** En los temas `portada` y `azul`, un PDF todo oscuro cansa. Por defecto alterna páginas claras con `"fondos": ["beige", "celeste"]` en el spec, y deja oscura solo la página del prompt principal con `"fondo": "oscuro"` en esa página (así la portada, el prompt y el cierre llevan el color de la marca). Valores por página: `beige`, `celeste`, `beige-celeste` (beige con tarjetas celeste), `oscuro`. Los estilos viven en `assets/fondos-claros.css`. Jhei aprobó esta combinación en el regalo #15.
+
 `assets/jhei-azul.css` y `assets/tema-azul.css` se generan con `scripts/make_tema_azul.py` a partir de `jhei.css` y `tema-portada.css`: si cambias esos dos, vuelve a correrlo.
 
 ## Número consecutivo

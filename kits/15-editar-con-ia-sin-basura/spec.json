@@ -235,7 +235,8 @@
           "label": "edicion-sin-basura",
           "code": "Vas a editar este video vertical para Reels y TikTok: [nombre-del-video.mp4]\nEl tema del video es: [de qué hablo en una frase]\n\nSigue estas 5 reglas sin excepción:\n\n1. TÍTULOS ESTILO TIKTOK\n- Usa una letra sans serif gruesa. Nunca serifas ni cursivas.\n- El gancho de los primeros 3 segundos va arriba, grande y legible en 1 segundo.\n- Los textos en pantalla van sin fondo, o con caja blanca y letra negra, o caja negra y letra blanca.\n- Subtítulos de 2 a 4 palabras a la vez, resaltando la palabra clave.\n\n2. RECURSOS REALES\n- Cuando hable de una herramienta, página o resultado, usa mis grabaciones de pantalla de la carpeta [recursos] o busca imágenes reales en la web.\n- Guarda cada recurso nuevo en la carpeta recursos con un nombre claro para volver a usarlo.\n\n3. IMÁGENES SIN ANIMAR\n- Nunca animes las imágenes ni las pongas flotando encima del video.\n- Van en vertical, a pantalla completa, sin esquinas redondeadas, sin bordes y sin sombras. Entran con un corte seco.\n\n4. CORTES\n- Corta cualquier silencio o espacio muerto de más de 0,1 segundos.\n- Si repito una frase, deja solo la última toma buena.\n- Solo cortes simples. Cero transiciones.\n\n5. MOVIMIENTO\n- Agrega una animación de movimiento cada 8 a 12 segundos: un zoom suave en la idea principal, un gráfico simple que explique un concepto o un dato en grande.\n- Nunca más de una animación a la vez.\n\nAntes de exportar, muéstrame la lista de cortes, textos y recursos que vas a usar, segundo por segundo, y espera mi aprobación."
         }
-      ]
+      ],
+      "fondo": "oscuro"
     },
     {
       "type": "content",
@@ -317,5 +318,9 @@
       "type": "image",
       "src": "taller-presencial-azul.jpg"
     }
+  ],
+  "fondos": [
+    "beige",
+    "celeste"
   ]
 }
