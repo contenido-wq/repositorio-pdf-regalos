@@ -21,8 +21,13 @@ van incrustadas. Nunca uses emojis ni ilustraciones de personas: la cara siempre
 | `portada` (por defecto) | negro cálido con brillo naranja, títulos en MAYÚSCULA + cursiva naranja subrayada, placas con borde naranja, prompts en ventana tipo Claude Code, esquinas de visor | todos los PDF salvo que Jhei pida otro |
 | `negro` | plantilla original: negro, tarjetas de prompt tipo papel | si pide "el estilo de antes" |
 | `claro` | fondo crema, texto casi negro, acentos naranja | si pide fondo blanco o claro |
+| `azul` | igual que `portada` pero en negro azulado con acentos cian (#1AD1FF) | cuando la portada diseñada de Jhei es azul: el PDF debe combinar con su portada |
 
-Se elige con `--tema=portada|negro|claro` o con `"tema"` en el spec.
+Se elige con `--tema=portada|negro|claro|azul` o con `"tema"` en el spec.
+
+**El PDF combina con la portada.** Si Jhei entrega una portada diseñada, mira su color dominante: naranja → `portada`, azul → `azul`. La foto de las páginas interiores (`photo` en el spec) sale de esa misma portada: recórtala (cara y pecho, sin tarjetas flotantes) y guárdala en la carpeta del kit. La imagen de cierre (por ejemplo, la invitación al taller) también va en el color del tema.
+
+`assets/jhei-azul.css` y `assets/tema-azul.css` se generan con `scripts/make_tema_azul.py` a partir de `jhei.css` y `tema-portada.css`: si cambias esos dos, vuelve a correrlo.
 
 ## Número consecutivo
 Cada regalo lleva un número consecutivo para saber en qué regalo va Jhei.

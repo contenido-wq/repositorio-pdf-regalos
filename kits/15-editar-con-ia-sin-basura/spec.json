@@ -1,7 +1,7 @@
 {
   "title": "Edita con IA sin que parezca basura",
-  "tema": "portada",
-  "photo": "jhei.jpg",
+  "tema": "azul",
+  "photo": "jhei-portada.jpg",
   "link": "https://jheitrujillo.com/pv-bio-ig/?utm_source=pdf&utm_medium=lead_magnet&utm_campaign=editar-con-ia-sin-basura",
   "pages": [
     {
@@ -315,7 +315,7 @@
     },
     {
       "type": "image",
-      "src": "taller-presencial.jpg"
+      "src": "taller-presencial-azul.jpg"
     }
   ]
 }

@@ -21,7 +21,9 @@ ASSETS = SKILL / "assets"
 PAGE_H = 1280
 MAX_H = 1500
 MAX_IMG = 200 * 1024
-TEMAS = {"portada": ("tema-portada.css", (12, 9, 8)), "negro": (None, (10, 10, 10)), "claro": ("tema-claro.css", (250, 247, 242))}
+TEMAS = {"portada": ("tema-portada.css", (12, 9, 8)), "negro": (None, (10, 10, 10)), "claro": ("tema-claro.css", (250, 247, 242)),
+         "azul": ("tema-azul.css", (8, 9, 12))}
+PF = ("portada", "azul")  # temas con estructura de portada (esquinas, ventana de Claude Code, placas)
 TEMA = "portada"
 
 
@@ -100,7 +102,7 @@ def bracket(s):
 def kicker(text, dot=False, accent=False):
     if not text:
         return ""
-    if TEMA == "portada":
+    if TEMA in PF:
         parts = [md(s.strip()) for s in text.split("·")]
         return f'<div class="kwrap"><div class="kplate">{"<span class=sep>·</span>".join(parts)}</div></div>'
     cls = "kicker" + (" dot" if dot else "") + (" accent" if accent else "")
@@ -127,7 +129,7 @@ def block(b, ctx):
         return '<ol class="numbered">' + "".join(
             f'<li><span class="n">{n}</span><span>{md(i)}</span></li>' for n, i in enumerate(b["items"], 1)) + "</ol>"
     if t == "prompt":
-        if TEMA == "portada":
+        if TEMA in PF:
             path = b.get("path") or f'Claude Code &gt; <b>{html.escape(b.get("label", ""))}</b>'
             return (f'<div class="card term"><div class="head"><span class="dots"><i></i><i></i><i></i></span>'
                     f'<span class="path">{path}</span><span class="chip">{html.escape(b.get("chip", "Prompt"))}</span></div>'
@@ -141,7 +143,7 @@ def block(b, ctx):
         return f'<div class="note dark"><div class="lbl">{html.escape(b.get("label", "Si te atascas"))}</div><div>{md(b["text"])}</div></div>'
     if t == "table":
         cols = b.get("cols", ["Dice", "En", "Escena"])
-        q = ("", "") if TEMA == "portada" else ("“", "”")
+        q = ("", "") if TEMA in PF else ("“", "”")
         rows = "".join(f'<div class="row"><div class="say">{q[0]}{html.escape(r[0])}{q[1]}</div><div class="at">{html.escape(r[1])}</div>'
                        f'<div class="what">{md(r[2])}</div></div>' for r in b["rows"])
         th = "".join(f"<div>{html.escape(c)}</div>" for c in cols)
@@ -198,7 +200,7 @@ def cover(p, ctx):
   </div>
   {button(h["button"], ctx, "pill") if h.get("button") else ""}
 </div>'''
-    return f'''<section class="page glow{" pf" if TEMA == "portada" else ""}">
+    return f'''<section class="page glow{" pf" if TEMA in PF else ""}">
   {kicker(p.get("kicker"), dot=True)}
   <div class="cover-title">{md(p["title"])}<span class="line2">{md(p["title_italic"])}</span></div>
   <p class="cover-sub">{md(p.get("subtitle", ""))}</p>
@@ -218,7 +220,7 @@ def image_page(p, ctx):
 def content(p, ctx):
     lede = f'<p class="lede">{md(p["lede"])}</p>' if p.get("lede") else ""
     dense = " dense" if p.get("dense") else ""
-    pf = " pf" if TEMA == "portada" else ""
+    pf = " pf" if TEMA in PF else ""
     return f'''<section class="page{dense}{pf}">
   {kicker(p.get("kicker"), dot=p.get("dot", False), accent=p.get("dot", False))}
   <h1 class="title">{md(p["title"])}</h1>
@@ -280,7 +282,7 @@ def main():
            "photo_fade": fade_uri(photo, bg), "link": spec.get("link")}
     render = {"cover": cover, "final": final, "image": image_page}
     pages = "".join(render.get(p["type"], content)(p, ctx) for p in spec["pages"])
-    css = '<link rel="stylesheet" href="jhei.css">'
+    css = f'<link rel="stylesheet" href="{"jhei-azul.css" if TEMA == "azul" else "jhei.css"}">'
     if tema_css:
         css += f'<link rel="stylesheet" href="{tema_css}">'
     css += '<link rel="stylesheet" href="compat-pdf.css">'
