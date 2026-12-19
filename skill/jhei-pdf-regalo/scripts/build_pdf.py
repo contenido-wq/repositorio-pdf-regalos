@@ -240,16 +240,24 @@ def content(p, ctx):
 def final(p, ctx):
     """Última hoja: una sola acción. Foto grande, oferta, un botón gigante y toda la hoja clicable.
     "link" en la página (por ejemplo, un link de pago) reemplaza el link general del spec.
-    "photo" en la página usa otra foto (horizontal, la cara en la mitad de arriba) solo para esta hoja."""
+    "photo" en la página usa otra foto (horizontal, la cara en la mitad de arriba) solo para esta hoja.
+    "image" muestra una imagen completa arriba, sin recortar ni desvanecer (por ejemplo, la portada del producto)."""
     href = html.escape(p.get("link") or ctx.get("link") or "#")
     bullets = "".join(f'<div class="fb"><span class="ck">✓</span><span>{md(b)}</span></div>' for b in p.get("bullets", []))
+    kick = f'<div class="fbadge{{}}">{md(p["kicker"])}</div>' if p.get("kicker") else ""
+    if p.get("image"):
+        top = f'<div class="fphoto full"><img src="{data_uri(p["image"])}"></div>'
+        badge_in = kick.format(" inline")
+    else:
+        foto = fade_uri(p["photo"], ctx["bg"]) if p.get("photo") else ctx["photo_fade"]
+        top = f'<div class="fphoto"><img src="{foto}">{kick.format("")}</div>'
+        badge_in = ""
     price = (f'<div class="fprice"><span class="amt">{md(p["price"])}</span>'
              f'<span class="pn">{md(p.get("price_note", ""))}</span></div>') if p.get("price") else ""
     return f'''<section class="page final">
   <a class="whole" href="{href}" aria-label="{html.escape(p["button"])}"></a>
-  <div class="fphoto"><img src="{fade_uri(p["photo"], ctx["bg"]) if p.get("photo") else ctx["photo_fade"]}">
-    {f'<div class="fbadge">{md(p["kicker"])}</div>' if p.get("kicker") else ""}</div>
-  <div class="fbody">
+  {top}
+  <div class="fbody">{badge_in}
     <div class="ftitle">{md(p["title"])}<span class="it">{md(p.get("title_italic", ""))}</span></div>
     <p class="ftext">{md(p.get("text", ""))}</p>
     <div class="fbullets">{bullets}</div>
