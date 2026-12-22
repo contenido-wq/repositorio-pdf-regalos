@@ -25,9 +25,11 @@ van incrustadas. Nunca uses emojis ni ilustraciones de personas: la cara siempre
 
 Se elige con `--tema=portada|negro|claro|azul` o con `"tema"` en el spec.
 
+**La portada sale del video.** Si Jhei no entrega portada, hazla tú en HTML (Playwright, 1080x1440, JPEG < 200 KB) con un frame real del video (su cara, ampliada) y los mismos elementos gráficos que aparecen en pantalla (ej. notas amarillas, tarjetas de resultado, la palabra clave). El título repite la promesa que dice en el video. Guarda el script en `kits/NN/img/generar_imagenes.py`.
+
 **El PDF combina con la portada.** Si Jhei entrega una portada diseñada, mira su color dominante: naranja → `portada`, azul → `azul`. La foto de las páginas interiores (`photo` en el spec) sale de esa misma portada: recórtala (cara y pecho, sin tarjetas flotantes) y guárdala en la carpeta del kit. La imagen de cierre (por ejemplo, la invitación al taller) también va en el color del tema.
 
-**Fondos que alternan (para descansar la vista).** En los temas `portada` y `azul`, un PDF todo oscuro cansa. Por defecto alterna páginas claras con `"fondos": ["beige", "celeste"]` en el spec, y deja oscura solo la página del prompt principal con `"fondo": "oscuro"` en esa página (así la portada, el prompt y el cierre llevan el color de la marca). Valores por página: `beige`, `celeste`, `beige-celeste` (beige con tarjetas celeste), `oscuro`. Los estilos viven en `assets/fondos-claros.css`. Jhei aprobó esta combinación en el regalo #15.
+**Fondos que alternan (para descansar la vista).** En los temas `portada` y `azul`, un PDF todo oscuro cansa. Por defecto alterna páginas claras con `"fondos": ["beige", "celeste"]` en el spec, y deja oscura solo la página del prompt principal con `"fondo": "oscuro"` en esa página (así la portada, el prompt y el cierre llevan el color de la marca). Valores por página: `beige`, `celeste`, `beige-celeste` (beige con tarjetas celeste), `oscuro`. Los estilos viven en `assets/fondos-claros.css`. Jhei aprobó esta combinación en el regalo #15. En el tema `portada`, `assets/fondos-claros-portada.css` cambia esas páginas a crema cálido con tinta café y acentos naranja (sin azul).
 
 `assets/jhei-azul.css` y `assets/tema-azul.css` se generan con `scripts/make_tema_azul.py` a partir de `jhei.css` y `tema-portada.css`: si cambias esos dos, vuelve a correrlo.
 

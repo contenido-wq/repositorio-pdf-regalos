@@ -311,6 +311,8 @@ def main():
         css += f'<link rel="stylesheet" href="{tema_css}">'
     if TEMA in PF:
         css += '<link rel="stylesheet" href="fondos-claros.css">'
+        if TEMA == "portada":
+            css += '<link rel="stylesheet" href="fondos-claros-portada.css">'
     css += '<link rel="stylesheet" href="compat-pdf.css">'
     doc = f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>{html.escape(spec["title"])}</title>
 <base href="{ASSETS.as_uri()}/">{css}</head><body>{pages}</body></html>'''

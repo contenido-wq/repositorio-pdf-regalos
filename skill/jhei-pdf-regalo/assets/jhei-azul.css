@@ -133,12 +133,12 @@ h1.title .em { font-size: 1.22em; }
 
 /* --- Tabla --- */
 .table { border: 1px solid var(--line-dark); border-radius: 16px; overflow: hidden; margin-bottom: 20px; background: #051D34; }
-.table .row { display: grid; grid-template-columns: 1fr 106px 1fr; gap: 0; border-top: 1px solid var(--line-dark);
+.table .row { display: grid; grid-template-columns: 1fr 132px 1fr; gap: 0; border-top: 1px solid var(--line-dark);
   padding: 18px 22px; align-items: center; }
 .table .row.th { border-top: 0; padding: 14px 22px; font-family: var(--mono); font-size: 11px; letter-spacing: .2em; color: #666F6F; text-transform: uppercase; }
 .table .say { font-family: var(--serif); font-style: italic; font-size: 21px; color: #fff; line-height: 1.15; padding-right: 16px; }
 .table .at { font-family: var(--mono); font-size: 12.5px; color: var(--o1); }
-.table .what { font-size: 14.5px; color: #D1D6D6; line-height: 1.4; }
+.table .what { padding-left: 8px; font-size: 14.5px; color: #D1D6D6; line-height: 1.4; }
 
 /* --- Notas para copiar --- */
 .snips { display: flex; flex-direction: column; gap: 12px; margin-bottom: 22px; }

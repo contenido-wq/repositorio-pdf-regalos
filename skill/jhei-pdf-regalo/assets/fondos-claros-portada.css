@@ -1,0 +1,8 @@
+/* Páginas claras en el tema portada (negro + naranja): tinta café oscuro y acentos naranja
+   en lugar del azul de fondos-claros.css. Se carga después de fondos-claros.css solo con tema portada.
+   "beige" = crema cálido · "arena" = un tono más tostado para alternar. Todo opaco. */
+.page.f-celeste       { --fbg: #FBF3E4; --fcard: #FFFFFF; --fline: #EADBC2; --fsoft: #F4E6CC; }
+.page.f-beige-celeste { --fbg: #F6F0E6; --fcard: #FBF3E4; --fline: #EADBC2; --fsoft: #F4E6CC; }
+.page.f-claro { --fink: #1C1410; --ftext: #3A2F27; --fmuted: #6B5E52; --facc: #D9530A; --facc2: #F2590C; }
+.page.f-claro h1.title .em::after {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 12' preserveAspectRatio='none'%3E%3Cpath d='M3 8 C 80 2, 190 2, 297 6' stroke='%23F2590C' stroke-width='3.2' fill='none' stroke-linecap='round'/%3E%3Cpath d='M40 11 C 120 6, 210 6, 280 9' stroke='%23F2590C' stroke-width='1.6' fill='none' stroke-linecap='round' opacity='.7'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }

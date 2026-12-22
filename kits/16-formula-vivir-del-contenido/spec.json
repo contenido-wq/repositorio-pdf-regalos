@@ -1,0 +1,176 @@
+{
+  "title": "La fórmula para vivir de tu contenido",
+  "tema": "portada",
+  "fondos": ["beige", "celeste"],
+  "link": "https://jheitrujillo.com/pv-bio-ig/?utm_source=pdf&utm_medium=lead_magnet&utm_campaign=formula-vivir-del-contenido",
+  "pages": [
+    { "type": "image", "src": "portada-pdf.jpg" },
+    {
+      "type": "content",
+      "kicker": "La fórmula · Lo que viste en el video",
+      "title": "Cada paso suma. ==Ninguno sobra.==",
+      "lede": "La mayoría hace solo el primer paso y se pregunta por qué no le compran. La fórmula funciona como una escalera: **cada nivel se apoya en el anterior** y te da un resultado distinto.",
+      "blocks": [
+        { "type": "img", "src": "img/escalera-video.jpg", "caption": "Así la expliqué en el video: las notas se van sumando, fila por fila.", "width": 70 },
+        { "type": "table", "cols": ["Haces esto", "Consigues", "Por qué"], "rows": [
+          ["Publicas a diario + muestras tu cara", "Vistas", "El algoritmo te muestra más y la gente empieza a reconocerte"],
+          ["+ Enseñas algo", "Seguidores", "Te siguen porque esperan aprender algo más mañana"],
+          ["+ Cuentas tu historia", "Confianza", "Te conocen. A quien conocen, le compran"]
+        ]},
+        { "type": "tip", "label": "La meta", "text": "Cuando la gente **confía en ti**, tu contenido deja de ser un pasatiempo y se convierte en clientes. Ese es el camino para **dedicarte de tiempo completo** a crear contenido para tu marca." }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Paso 1 · Publica a diario",
+      "title": "Todos los días. ==Sin morir en el intento.==",
+      "lede": "Publicar a diario es lo que hace que el algoritmo y las personas se acostumbren a verte. El truco: **publicar a diario no es grabar a diario**.",
+      "blocks": [
+        { "type": "img", "src": "img/semana-grabacion.jpg" },
+        { "type": "numbered", "items": [
+          "**Elige tu día de grabación.** Un bloque de 2 horas a la semana, siempre el mismo día.",
+          "**Llega con 7 ideas escritas.** Una frase por idea: qué vas a decir en los primeros 3 segundos.",
+          "**Graba todo seguido**, con la misma ropa y el mismo lugar. No edites mientras grabas.",
+          "**Programa las publicaciones.** Instagram y TikTok te dejan dejarlas listas con fecha y hora.",
+          "**Responde comentarios** en los primeros 30 minutos de cada publicación."
+        ]},
+        { "type": "done", "label": "Listo cuando", "text": "Tienes **7 videos listos** antes de que empiece la semana y no dependes de la inspiración del día." }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Paso 1 · Muestra tu cara",
+      "title": "La gente sigue ==personas, no logos.==",
+      "lede": "Un video con tu cara se detiene más en el feed que uno con textos o fotos de producto. Además, cada vez que te ven, **te reconocen un poco más**. No necesitas un estudio.",
+      "blocks": [
+        { "type": "img", "src": "img/muestra-tu-cara.jpg" },
+        { "type": "grid", "items": [
+          ["Si te da pena", "Empieza con **voz y manos** mostrando lo que haces. En la semana 2, sale tu cara."],
+          ["Si te trabas", "Escribe solo la **primera frase**. El resto dilo con tus palabras, como si le explicaras a un amigo."],
+          ["Si no te gusta cómo sales", "Graba 3 videos seguidos y publica el tercero. **El primero siempre es el peor.**"],
+          ["Si no tienes equipo", "Tu celular, una ventana de frente y un micrófono de solapa básico. Nada más."]
+        ]}
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Paso 2 · Enseña algo",
+      "title": "Enseña y ==te van a seguir.==",
+      "lede": "Las vistas te las da publicar con tu cara. Los **seguidores** te los da enseñar: alguien te sigue cuando piensa \"si sigo viendo a esta persona, voy a aprender\".",
+      "blocks": [
+        { "type": "img", "src": "img/ganchos-evita-asi-si.jpg", "caption": "La primera frase decide si se quedan. Promete algo concreto." },
+        { "type": "grid", "items": [
+          ["Paso a paso", "\"Cómo hago **[resultado]** en 3 pasos\". Muestra el proceso real."],
+          ["Error común", "\"El error que hace que **[problema]**\". Corriges y das la solución."],
+          ["Lista", "\"**3 herramientas** que uso para **[tarea]**\". Rápido y guardable."],
+          ["Mito vs. realidad", "\"Te dijeron que **[mito]**. En realidad...\". Rompe una creencia."],
+          ["Antes y después", "Muestra un **resultado** y explica qué cambiaste para lograrlo."],
+          ["Respuesta", "Toma una **pregunta de tus comentarios** y respóndela en video."]
+        ]},
+        { "type": "tip", "label": "Regla de oro", "text": "Enseña **una sola cosa por video**. Si tienes 3 ideas, son 3 videos, no uno largo." }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Paso 3 · Cuenta tu historia",
+      "title": "Te conocen, ==te creen.==",
+      "lede": "Enseñar te da seguidores. Pero la gente **le compra a quien conoce**. Tu historia es lo único que nadie puede copiar: por eso genera confianza.",
+      "blocks": [
+        { "type": "img", "src": "img/estructura-historia.jpg" },
+        { "type": "grid", "items": [
+          ["Tu origen", "Dónde estabas antes de hacer lo que haces hoy."],
+          ["Tu peor error", "Lo que salió mal y lo que aprendiste. **Lo vulnerable conecta.**"],
+          ["Tu porqué", "La razón real por la que haces esto, más allá del dinero."],
+          ["Un cliente", "Cómo llegó, qué problema tenía y cómo terminó. Con su permiso."],
+          ["Detrás de cámaras", "Tu día, tu lugar de trabajo, cómo preparas lo que vendes."],
+          ["Una opinión", "Algo de tu industria con lo que **no estás de acuerdo** y por qué."]
+        ]}
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Todo junto · Tu semana",
+      "title": "La fórmula completa ==en 7 días.==",
+      "lede": "No tienes que elegir entre enseñar o contar historias. Los mezclas en la semana. Así se ve una semana con los 4 pasos:",
+      "blocks": [
+        { "type": "img", "src": "img/mezcla-semanal.jpg" },
+        { "type": "checklist", "items": [
+          "**3 videos enseñando** algo útil (te traen seguidores).",
+          "**2 historias**: una tuya y una de un cliente (te traen confianza).",
+          "**1 detrás de cámaras** para que vean cómo trabajas.",
+          "**1 invitación** a comprar, agendar o escribirte. Solo una: ya te ganaste el derecho a pedirla."
+        ]},
+        { "type": "tip", "label": "Ojo", "text": "Si solo vendes, la gente se va. Si nunca vendes, nadie sabe que puede comprarte. **Una invitación por semana** es suficiente." }
+      ]
+    },
+    {
+      "type": "content",
+      "fondo": "oscuro",
+      "kicker": "Prompt · Copia y pega en Claude",
+      "title": "Tu semana de contenido ==en 2 minutos.==",
+      "lede": "Pega este prompt en **Claude** (o ChatGPT), cambia lo que está entre corchetes y te entrega los 7 videos de la semana con la fórmula aplicada.",
+      "blocks": [
+        { "type": "prompt", "chip": "Prompt de la semana", "label": "semana-con-la-formula", "path": "Claude", "code": "Actúa como estratega de contenido para Instagram y TikTok.\n\nMi negocio: [qué vendo y a quién]\nMi cliente ideal: [quién es y qué problema tiene]\nMi historia: [de dónde vengo, un error que cometí y por qué hago esto]\n\nCrea mi plan de 7 videos para esta semana con esta fórmula:\n- 3 videos que enseñen algo concreto a mi cliente ideal\n- 2 videos que cuenten una historia (una mía y una de un cliente) con la estructura: antes, quiebre, después, lección\n- 1 video de detrás de cámaras\n- 1 video que invite a [comprar / agendar / escribirme por WhatsApp]\n\nPara cada video dame:\n1. Día de la semana\n2. Gancho: la primera frase, de máximo 12 palabras, que prometa algo concreto\n3. Guion corto para decirlo a cámara en 30 a 45 segundos\n4. Texto para poner en pantalla\n5. Llamado a la acción del final\n\nEscribe como hablo yo: directo, cercano y sin palabras rebuscadas." },
+        { "type": "tip", "label": "Hazlo tuyo", "text": "Mientras más real sea lo que escribes en **[mi historia]**, mejores salen las historias. No pongas lo que suena bonito: pon lo que de verdad pasó." }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Plan de 30 días · Sube un escalón por semana",
+      "title": "Un paso nuevo ==cada semana.==",
+      "lede": "No intentes hacer todo desde el día 1. Sube la escalera igual que en el video: una nota nueva cada semana.",
+      "blocks": [
+        { "type": "flow", "items": [
+          ["Semana 1", "Publica a diario y muestra tu cara. Solo eso: crea el hábito."],
+          ["Semanas 2 y 3", "Suma enseñar algo. Usa los 6 formatos de la página de Enseña algo."],
+          ["Semana 4", "Suma tu historia y tu primera invitación a comprar."]
+        ]},
+        { "type": "checklist", "items": [
+          "Elegí mi **día de grabación** y lo puse en el calendario.",
+          "Escribí **7 ganchos** para la primera semana.",
+          "Grabé con **luz de frente** y el celular a la altura de los ojos.",
+          "Publiqué **7 días seguidos** sin fallar.",
+          "Hice mi primer video **enseñando algo** concreto.",
+          "Conté **mi historia** con la estructura antes, quiebre, después, lección.",
+          "Hice **una invitación** a comprar y respondí a todos los que escribieron."
+        ]},
+        { "type": "done", "label": "Al día 30", "text": "Tienes **30 videos publicados**, sabes qué tipo de video te trae vistas, cuál te trae seguidores y cuál te trae mensajes de clientes." }
+      ]
+    },
+    {
+      "type": "content",
+      "kicker": "Preguntas frecuentes · Lo que más me preguntan",
+      "title": "Antes de que ==lo preguntes.==",
+      "blocks": [
+        { "type": "faq", "items": [
+          ["¿De verdad tengo que publicar todos los días?", "Es lo que más acelera los resultados. Si hoy no puedes, empieza con 4 días por semana y sube a 7 cuando tengas tu día de grabación funcionando."],
+          ["¿Y si no quiero mostrar mi cara?", "Puedes empezar con voz y manos, pero la confianza se gana más rápido cuando te ven. La gente le compra a personas."],
+          ["No sé qué enseñar", "Enseña lo que tus clientes te preguntan antes de comprarte. Cada pregunta que respondes por WhatsApp es un video."],
+          ["Mi historia no es interesante", "No tiene que ser épica: tiene que ser real. Un error, una decisión difícil o un cliente que te marcó es suficiente."],
+          ["¿Cuánto tarda en funcionar?", "Depende de tu nicho y de tu constancia. Lo que sí es seguro: sin publicar a diario, la fórmula no arranca. Mide tus avances cada 30 días, no cada día."]
+        ]}
+      ]
+    },
+    {
+      "type": "final",
+      "link": "https://app.wemany.com/pay/7fQOVcr80jQneTBD",
+      "kicker": "Siguiente paso · Mapa de Visibilidad",
+      "title": "¿Publicas y nadie te ve?",
+      "title_italic": "Te doy el mapa.",
+      "text": "Ya tienes la fórmula. Ahora falta que **te vean las personas correctas**. **El Mapa de Visibilidad** es el paso a paso para que tu negocio aparezca en Instagram y TikTok en 7 días.",
+      "bullets": [
+        "Un **perfil que se entiende** en 3 segundos",
+        "**Aparecer** cuando buscan lo que vendes",
+        "**Historias** que generan confianza",
+        "**Videos que llegan** a gente que no te sigue",
+        "Un **plan claro** para cada día"
+      ],
+      "price": "$9 USD",
+      "price_note": "Pago único",
+      "button": "Quiero el Mapa por $9 →",
+      "note": "Toca el botón para comprarlo",
+      "image": "mapa-visibilidad.jpg",
+      "fondo": "venta"
+    }
+  ]
+}
