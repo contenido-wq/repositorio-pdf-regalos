@@ -22,6 +22,7 @@ van incrustadas. Nunca uses emojis ni ilustraciones de personas: la cara siempre
 | `negro` | plantilla original: negro, tarjetas de prompt tipo papel | si pide "el estilo de antes" |
 | `claro` | fondo crema, texto casi negro, acentos naranja | si pide fondo blanco o claro |
 | `azul` | igual que `portada` pero en azul marino (#01162C, como el fondo de la portada azul) con acentos cian eléctrico (#1AF0FF) | cuando la portada diseñada de Jhei es azul: el PDF debe combinar con su portada |
+| `terracota` | estilo de sus carruseles: café oscuro, bloques terracota #C9674E y titulares en serif recta (Instrument Serif) | cuando la portada o el carrusel usan serif blanca y terracota |
 
 Se elige con `--tema=portada|negro|claro|azul` o con `"tema"` en el spec.
 
@@ -30,6 +31,8 @@ Se elige con `--tema=portada|negro|claro|azul` o con `"tema"` en el spec.
 **El PDF combina con la portada.** Si Jhei entrega una portada diseñada, mira su color dominante: naranja → `portada`, azul → `azul`. La foto de las páginas interiores (`photo` en el spec) sale de esa misma portada: recórtala (cara y pecho, sin tarjetas flotantes) y guárdala en la carpeta del kit. La imagen de cierre (por ejemplo, la invitación al taller) también va en el color del tema.
 
 **Fondos que alternan (para descansar la vista).** En los temas `portada` y `azul`, un PDF todo oscuro cansa. Por defecto alterna páginas claras con `"fondos": ["beige", "celeste"]` en el spec, y deja oscura solo la página del prompt principal con `"fondo": "oscuro"` en esa página (así la portada, el prompt y el cierre llevan el color de la marca). Valores por página: `beige`, `celeste`, `beige-celeste` (beige con tarjetas celeste), `oscuro`. Los estilos viven en `assets/fondos-claros.css`. Jhei aprobó esta combinación en el regalo #15. En el tema `portada`, `assets/fondos-claros-portada.css` cambia esas páginas a crema cálido con tinta café y acentos naranja (sin azul).
+
+El tema `terracota` se genera con `scripts/make_tema_terracota.py` (córrelo si cambias `jhei.css`, `tema-portada.css` o los `fondos-claros*.css`); sus titulares se editan en `assets/tema-terracota-extra.css`. Cuando la portada es un carrusel, usa la primera lámina como `image` y recorta las tarjetas de las demás láminas para las páginas interiores (sin las fotos de fondo donde salen terceros).
 
 `assets/jhei-azul.css` y `assets/tema-azul.css` se generan con `scripts/make_tema_azul.py` a partir de `jhei.css` y `tema-portada.css`: si cambias esos dos, vuelve a correrlo.
 

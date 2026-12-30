@@ -1,0 +1,10 @@
+/* Titulares como los carruseles de Jhei: serif recta, sin mayúsculas, palabras clave en bloque terracota. */
+@font-face { font-family: "ISerif"; src: url("fonts/instrument-serif.ttf"); }
+.page h1.title, .page .ftitle { font-family: "ISerif", serif; font-weight: 400; text-transform: none; letter-spacing: -.01em;
+  font-size: 52px; line-height: 1.06; }
+.page h1.title .em, .page .ftitle .it { display: block; width: fit-content; max-width: 100%; margin: 6px auto 0;
+  font-family: "ISerif", serif; font-style: normal; text-transform: none; font-size: 1em; line-height: 1.08;
+  letter-spacing: -.01em; color: #FFFFFF; background: #C9674E; padding: 0 14px 6px; }
+.page h1.title .em::after { display: none; }
+.page.f-claro h1.title .em { color: #FFFFFF; }
+.page.final.f-venta .ftitle .it { background: #F2590C; color: #FFFFFF; }

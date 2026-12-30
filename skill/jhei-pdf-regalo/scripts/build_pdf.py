@@ -22,9 +22,10 @@ PAGE_H = 1280
 MAX_H = 1500
 MAX_IMG = 200 * 1024
 TEMAS = {"portada": ("tema-portada.css", (12, 9, 8)), "negro": (None, (10, 10, 10)), "claro": ("tema-claro.css", (250, 247, 242)),
-         "azul": ("tema-azul.css", (1, 22, 44))}
+         "azul": ("tema-azul.css", (1, 22, 44)),
+         "terracota": ("tema-terracota.css", (18, 11, 10))}
 FONDOS_CLAROS = ("beige", "celeste", "beige-celeste")  # fondos claros por página (temas con estructura de portada)
-PF = ("portada", "azul")  # temas con estructura de portada (esquinas, ventana de Claude Code, placas)
+PF = ("portada", "azul", "terracota")  # temas con estructura de portada (esquinas, ventana de Claude Code, placas)
 TEMA = "portada"
 
 
@@ -306,13 +307,17 @@ def main():
            "photo_fade": fade_uri(photo, bg), "link": spec.get("link"), "fondos_ciclo": spec.get("fondos"), "bg": bg}
     render = {"cover": cover, "final": final, "image": image_page}
     pages = "".join(render.get(p["type"], content)(p, ctx) for p in spec["pages"])
-    css = f'<link rel="stylesheet" href="{"jhei-azul.css" if TEMA == "azul" else "jhei.css"}">'
+    base = {"azul": "jhei-azul.css", "terracota": "jhei-terracota.css"}.get(TEMA, "jhei.css")
+    css = f'<link rel="stylesheet" href="{base}">'
     if tema_css:
         css += f'<link rel="stylesheet" href="{tema_css}">'
     if TEMA in PF:
         css += '<link rel="stylesheet" href="fondos-claros.css">'
         if TEMA == "portada":
             css += '<link rel="stylesheet" href="fondos-claros-portada.css">'
+    if TEMA == "terracota":
+        css += '<link rel="stylesheet" href="fondos-claros-terracota.css">'
+        css += '<link rel="stylesheet" href="tema-terracota-extra.css">'
     css += '<link rel="stylesheet" href="compat-pdf.css">'
     doc = f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>{html.escape(spec["title"])}</title>
 <base href="{ASSETS.as_uri()}/">{css}</head><body>{pages}</body></html>'''
