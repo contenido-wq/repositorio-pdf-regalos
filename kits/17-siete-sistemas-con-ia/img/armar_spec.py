@@ -45,7 +45,7 @@ pages = [
          tabla(["Rol", "Hora", "Qué hace"], [
              ["Investigador", "6:00", "Busca noticias de tu nicho"],
              ["Bibliotecario", "6:45", "Ordena tus notas y guardados"],
-             ["Guionista", "7:15", "Escribe borradores de reels"],
+             ["Guionista", "Luego", "Escribe borradores de reels"],
              ["Jefe", "8:00", "Te entrega una sola página"]])]),
     {"type": "content", "kicker": "Sistema 01 · Cómo montarlo", "title": "Ármalo ==en 3 pasos.==",
      "lede": "Empieza solo con el resumen diario. Cuando funcione una semana, separas los roles.", "blocks": [
