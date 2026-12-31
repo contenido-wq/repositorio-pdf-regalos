@@ -112,3 +112,4 @@ Para regalos de "paso a paso" o sistemas: `python3 scripts/build_guia.py guia.js
 - Cada página de sistema repite la misma plantilla: título corto, una frase, captura con números, 3 pasos, texto para pegar, "Está bien hecho cuando" y "Necesitas".
 - Un solo mundo visual por guía: una franja de objetos en todas las páginas y un objeto por sistema (imágenes generadas, fondo oscuro plano, JPEG < 200 KB). Ejemplo completo: `kits/17-siete-sistemas-con-ia/img/armar_guia.py` y `preparar_arte.py`.
 - No inventes capturas ni digas que un prompt está probado si no lo está.
+- Landing del Mapa de Visibilidad (para los botones de los regalos): `https://monetizatutalento.net/mapa/`, con `utm_source=pdf&utm_medium=lead_magnet&utm_campaign=<kit>`. No mandes directo al link de pago.

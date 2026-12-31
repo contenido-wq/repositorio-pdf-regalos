@@ -142,7 +142,7 @@ pages = [
      "bullets": ["✓ Un **perfil que se entiende** en 3 segundos", "✓ **Aparecer** cuando buscan lo que vendes", "✓ **Historias** que generan confianza",
                  "✓ **Videos que llegan** a gente que no te sigue", "✓ Un **plan claro** para cada día"],
      "button": "Sí, quiero ver el Mapa para mi negocio →",
-     "link": "https://app.wemany.com/pay/7fQOVcr80jQneTBD",
+     "link": "https://monetizatutalento.net/mapa/?utm_source=pdf&utm_medium=lead_magnet&utm_campaign=7-sistemas-con-ia",
      "note": "Toca el botón y conoce el Mapa"},
 ]
 
