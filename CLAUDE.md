@@ -13,6 +13,8 @@ Cada regalo nuevo lleva el siguiente número de `REGALOS.md` (ahí dice cuál si
 5. Una versión corregida conserva su número: reemplaza el archivo, no crea uno nuevo.
 6. **Al entregar, termina SIEMPRE con el link de Drive solo, en su propio bloque de código** (sin texto alrededor), listo para copiarlo y pegarlo en Chavi, la herramienta que automatiza la entrega. Confirma que el archivo esté compartido como "cualquiera con el link: lector"; si no, compártelo así.
 
+7. **Entrega también la portada del regalo** como archivo aparte para Chavi: JPEG de la página 1, de menos de 150 KB, guardado en el kit como `NN_Portada_Titulo_Chavi.jpg` y enviado en el chat.
+
 ## Cómo se genera un PDF
 
 Usa SIEMPRE la skill de este repo (es la versión actualizada de `jhei-pdf-regalo`):
