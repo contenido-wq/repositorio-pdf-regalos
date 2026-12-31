@@ -108,7 +108,7 @@ Marcado en textos: `==palabras==` → serif cursiva naranja (una por titular, al
 
 Para regalos de "paso a paso" o sistemas: `python3 scripts/build_guia.py guia.json salida.pdf`.
 
-- Estructura: portada, "empieza aquí" (la persona le pasa el PDF a Claude), orden de montaje, requisitos, archivo cerebro, una página por sistema, errores comunes, plan y cierre (en el #17 no vende directo: pregunta si quiere ver el Mapa y el botón abre WhatsApp con el mensaje escrito).
+- Estructura: portada, "empieza aquí" (la persona le pasa el PDF a Claude), orden de montaje, requisitos, archivo cerebro, una página por sistema, errores comunes, plan y cierre (en el #17 no vende directo: pregunta si quiere ver el Mapa y el botón lleva a la página del Mapa, sin mostrar precio).
 - Cada página de sistema repite la misma plantilla: título corto, una frase, captura con números, 3 pasos, texto para pegar, "Está bien hecho cuando" y "Necesitas".
 - Un solo mundo visual por guía: una franja de objetos en todas las páginas y un objeto por sistema (imágenes generadas, fondo oscuro plano, JPEG < 200 KB). Ejemplo completo: `kits/17-siete-sistemas-con-ia/img/armar_guia.py` y `preparar_arte.py`.
 - No inventes capturas ni digas que un prompt está probado si no lo está.

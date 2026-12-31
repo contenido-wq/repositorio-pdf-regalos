@@ -25,4 +25,4 @@ Cada PDF regalo lleva un número consecutivo. El siguiente regalo es el **#18**.
 | 14 | Tu Editor de Video con Claude Code | 2026-12-16 | [14_Editor_de_Video_Claude_Code_Jhei.pdf](https://drive.google.com/file/d/1uAw0rrGDdij2IY4Ho_2gf5tYeHJzWexO/view) |
 | 15 | Edita con IA sin que parezca basura | 2026-12-19 | [15_Edita_con_IA_sin_que_Parezca_Basura_Jhei.pdf](https://drive.google.com/file/d/1Xf9vuqbt3DtOt6kycVb5m8PJ-gUqxOEB/view) |
 | 16 | La fórmula para vivir de tu contenido | 2026-12-22 | [16_La_Formula_para_Vivir_de_tu_Contenido_Jhei.pdf](https://drive.google.com/file/d/1efoR9tF6OMZpVlgdpET1HSjjdu8L843U/view) |
-| 17 | 7 sistemas con IA que manejan mis redes | 2026-12-30 | [17_7_Sistemas_con_IA_para_tus_Redes_Jhei.pdf](https://drive.google.com/file/d/19IRtFwLtNjXXNCqvIPibryhCXXUeu4Fz/view) |
+| 17 | 7 sistemas con IA que manejan mis redes | 2026-12-30 | [17_7_Sistemas_con_IA_para_tus_Redes_Jhei.pdf](https://drive.google.com/file/d/1DZOl4QCq9dRELoa7Wkt0mZmPCsrzYeR2/view) |

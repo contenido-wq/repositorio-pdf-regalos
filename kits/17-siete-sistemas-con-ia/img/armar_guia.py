@@ -142,8 +142,8 @@ pages = [
      "bullets": ["✓ Un **perfil que se entiende** en 3 segundos", "✓ **Aparecer** cuando buscan lo que vendes", "✓ **Historias** que generan confianza",
                  "✓ **Videos que llegan** a gente que no te sigue", "✓ Un **plan claro** para cada día"],
      "button": "Sí, quiero ver el Mapa para mi negocio →",
-     "link": "https://wa.me/573003979618?text=S%C3%AD%2C%20estoy%20interesado%20en%20ver%20el%20Mapa%20de%20Visibilidad%20para%20mi%20negocio",
-     "note": "Se abre WhatsApp con el mensaje listo. Solo dale enviar."},
+     "link": "https://app.wemany.com/pay/7fQOVcr80jQneTBD",
+     "note": "Toca el botón y conoce el Mapa"},
 ]
 
 (KIT / "guia.json").write_text(json.dumps({"title": "7 sistemas con IA que manejan mis redes", "franja": "img/franja.jpg", "pages": pages},
