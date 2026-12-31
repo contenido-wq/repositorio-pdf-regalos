@@ -15,3 +15,9 @@ Comenta SOCIAL y te los envío.
 ## Respuesta automática (DM)
 
 Aquí va la guía de los 7 sistemas. No la leas de corrido: guarda el PDF, pásaselo a Claude (página 2) y monta uno por semana.
+
+## Respuesta en WhatsApp (cuando toquen el botón final)
+
+Llega el mensaje: "Sí, estoy interesado en ver el Mapa de Visibilidad para mi negocio".
+
+¡Qué bueno! Antes de mostrártelo, cuéntame: ¿qué vende tu negocio y qué es lo que más te cuesta hoy en redes?

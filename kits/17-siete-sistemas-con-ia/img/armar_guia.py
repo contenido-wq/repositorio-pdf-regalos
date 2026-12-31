@@ -137,12 +137,13 @@ pages = [
         ["tabla", ["Mira esto", "Te dice"], [["Citas agendadas por publicación", "Qué contenido vende"], ["Guardados y compartidos", "Qué repetir con otro ángulo"],
                    ["Horas que te ahorraste", "Qué sistema montar mejor"]]]]),
 
-    {"type": "final", "image": "mapa-visibilidad.jpg", "title": "¿Publicas y nadie te ve?", "title2": "Te doy el mapa.",
-     "text": "Ya tienes los sistemas. Ahora falta que **te vean las personas correctas**. El **Mapa de Visibilidad** es el paso a paso para que tu negocio aparezca en Instagram y TikTok en 7 días.",
+    {"type": "final", "image": "mapa-visibilidad.jpg", "title": "¿Quieres ver el sistema", "title2": "que uso yo?",
+     "text": "Está en **El Mapa de Visibilidad**: la estrategia exacta, para que la ejecutes paso a paso en tu negocio.",
      "bullets": ["✓ Un **perfil que se entiende** en 3 segundos", "✓ **Aparecer** cuando buscan lo que vendes", "✓ **Historias** que generan confianza",
                  "✓ **Videos que llegan** a gente que no te sigue", "✓ Un **plan claro** para cada día"],
-     "price": "$9 USD", "price_note": "Pago único", "button": "Quiero el Mapa por $9 →", "link": "https://app.wemany.com/pay/7fQOVcr80jQneTBD",
-     "note": "Toca el botón para comprarlo"},
+     "button": "Sí, quiero ver el Mapa para mi negocio →",
+     "link": "https://wa.me/573003979618?text=S%C3%AD%2C%20estoy%20interesado%20en%20ver%20el%20Mapa%20de%20Visibilidad%20para%20mi%20negocio",
+     "note": "Se abre WhatsApp con el mensaje listo. Solo dale enviar."},
 ]
 
 (KIT / "guia.json").write_text(json.dumps({"title": "7 sistemas con IA que manejan mis redes", "franja": "img/franja.jpg", "pages": pages},

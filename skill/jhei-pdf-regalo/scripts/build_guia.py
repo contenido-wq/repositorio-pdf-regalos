@@ -4,7 +4,7 @@
 Uso: python3 build_guia.py guia.json salida.pdf
 
 Páginas: cover | texto (bloques) | sistema (título, frase, captura con números, pasos, prompt,
-"está bien hecho cuando", "necesitas") | final (venta con botón).
+"está bien hecho cuando", "necesitas") | final (cierre con botón; el precio es opcional).
 Bloques de "texto": p, h2, num, tabla, prompt, checks, nota.
 Marcado: ==palabra== (bloque terracota), **negrita**, [hueco] resaltado dentro de prompts.
 Las rutas de imagen son relativas a la carpeta del spec. Cada imagen: JPEG plano de menos de 200 KB
@@ -82,21 +82,27 @@ td{border-bottom:1px solid #DDCFBC;padding:7px 10px 7px 0;vertical-align:top}
 .cover .sub small{display:block;font-family:G;font-size:15px;color:#E89A83;margin-top:10px}
 .final{background:#F5EEE1;text-align:center;align-items:center}
 .final>img{display:block;width:720px}
-.final h1{font-size:46px;margin-top:20px}
+.final h1{font-size:56px;margin-top:38px}
 .final h1 em{background:#F2590C;display:inline-block;margin-top:6px}
-.final p{font-size:15px;line-height:1.5;padding:12px 60px 0}
-.final ul{list-style:none;text-align:left;margin-top:14px;font-size:14.5px;line-height:1.85}
+.final p{font-size:18px;line-height:1.5;padding:22px 60px 0}
+.final ul{list-style:none;text-align:left;margin-top:26px;font-size:17.5px;line-height:2.1}
 .final li b{color:#C2470A}
 .precio{font-size:38px;font-weight:800;margin-top:14px;line-height:1.1}
 .precio small{display:block;font-size:12px;font-weight:400;color:#6B5D52}
-.btn{display:block;width:600px;background:#F2590C;color:#fff;text-decoration:none;font-weight:700;font-size:18px;border-radius:12px;padding:17px;margin-top:14px}
-.tras{font-size:13px;margin-top:14px;color:#6B5D52}
+.btn{display:block;width:600px;background:#F2590C;color:#fff;text-decoration:none;font-weight:700;font-size:18px;border-radius:12px;padding:20px;margin-top:36px;font-size:20px}
+.tras{font-size:15px;margin-top:14px;color:#6B5D52}
 .tras a{color:#C2470A}
 """
 
 
 def num(items):
     return '<div class="num">' + "".join(f'<div><span class="n">{i}</span><span>{md(t)}</span></div>' for i, t in enumerate(items, 1)) + "</div>"
+
+
+def precio(p):
+    if not p.get("price"):
+        return ""
+    return f'<div class="precio">{md(p["price"])}<small>{md(p.get("price_note", ""))}</small></div>'
 
 
 def bloque(b):
@@ -142,7 +148,7 @@ def main():
         elif t == "final":
             body = (f'<img src="{src(p["image"])}"><h1>{md(p["title"])}<br><em>{md(p["title2"])}</em></h1><p>{md(p["text"])}</p>'
                     f'<ul>{"".join(f"<li>{md(x)}</li>" for x in p["bullets"])}</ul>'
-                    f'<div class="precio">{md(p["price"])}<small>{md(p["price_note"])}</small></div>'
+                    f'{precio(p)}'
                     f'<a class="btn" href="{p["link"]}">{md(p["button"])}</a>'
                     f'<div class="tras">{md(p["note"])}</div>')
         elif t == "texto":
