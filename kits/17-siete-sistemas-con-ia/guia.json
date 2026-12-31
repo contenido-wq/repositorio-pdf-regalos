@@ -1,0 +1,630 @@
+{
+ "title": "7 sistemas con IA que manejan mis redes",
+ "franja": "img/franja.jpg",
+ "pages": [
+  {
+   "type": "cover",
+   "image": "portada-pdf.jpg",
+   "sub": "Los 7, paso a paso",
+   "small": "Pásale esta guía a Claude y móntalos contigo"
+  },
+  {
+   "type": "texto",
+   "kicker": "Empieza aquí",
+   "title": "Esta guía no se lee. ==Se ejecuta.==",
+   "deck": "Tú decides. Claude te acompaña a montar cada sistema.",
+   "blocks": [
+    [
+     "h2",
+     "Haz esto primero"
+    ],
+    [
+     "num",
+     [
+      "Crea en tu computador una carpeta llamada **mis-sistemas**.",
+      "Guarda este PDF adentro con el nombre **guia.pdf**.",
+      "Abre Claude en esa carpeta (la app de escritorio o Claude Code).",
+      "Pega el texto de abajo. Después avanza **un sistema por semana**."
+     ]
+    ],
+    [
+     "prompt",
+     "Pega esto en Claude",
+     "Lee guia.pdf completa, incluidas las imágenes. Después dime en palabras\nsencillas:\n1. Qué vamos a montar.\n2. Qué necesitas de mí antes de empezar.\n3. Con qué sistema me conviene arrancar y por qué.\n\nMi negocio es [qué vendes y a quién].\nNo construyas nada todavía."
+    ],
+    [
+     "h2",
+     "Cómo está hecha cada página"
+    ],
+    [
+     "tabla",
+     [
+      "Parte",
+      "Para qué sirve"
+     ],
+     [
+      [
+       "La imagen con números",
+       "Ves a dónde vas a llegar"
+      ],
+      [
+       "Los 3 pasos",
+       "Lo que haces tú"
+      ],
+      [
+       "El texto para pegar",
+       "Lo que hace la IA"
+      ],
+      [
+       "Está bien hecho cuando",
+       "Cómo sabes que funcionó"
+      ]
+     ]
+    ]
+   ],
+   "tile": null
+  },
+  {
+   "type": "texto",
+   "kicker": "El orden",
+   "title": "No montes los 7 ==el mismo día.==",
+   "deck": "Primero los que te devuelven tiempo desde la primera semana.",
+   "blocks": [
+    [
+     "tabla",
+     [
+      "Semana",
+      "Sistema",
+      "Qué ganas",
+      "Pág."
+     ],
+     [
+      [
+       "1",
+       "**Escribir con la voz**",
+       "Le das más contexto a la IA",
+       "9"
+      ],
+      [
+       "2",
+       "**Edición de video**",
+       "Dejas de editar a mano",
+       "8"
+      ],
+      [
+       "3",
+       "**Un video, cinco piezas**",
+       "Publicas más sin grabar más",
+       "11"
+      ],
+      [
+       "4",
+       "**Agenda automática**",
+       "El contenido llena tu calendario",
+       "10"
+      ],
+      [
+       "5",
+       "**Jefe de contenido**",
+       "Amaneces con un resumen",
+       "6"
+      ],
+      [
+       "6",
+       "**Banco de ideas**",
+       "No vuelves a quedarte en blanco",
+       "7"
+      ],
+      [
+       "7",
+       "**Estilo gráfico**",
+       "Tus videos se reconocen",
+       "12"
+      ]
+     ]
+    ],
+    [
+     "nota",
+     "¿Poco tiempo? Monta solo los de las semanas **1, 2 y 3**. Ahí ya tienes un video editado y cinco piezas."
+    ],
+    [
+     "h2",
+     "Antes de automatizar"
+    ],
+    [
+     "p",
+     "Haz cada tarea **a mano una vez**. Si no te funciona así, automatizarla solo multiplica el problema."
+    ]
+   ],
+   "tile": null
+  },
+  {
+   "type": "texto",
+   "kicker": "Preparación",
+   "title": "Lo que ==necesitas.==",
+   "deck": "No hace falta todo el primer día. Instala cada cosa la semana que la uses.",
+   "blocks": [
+    [
+     "tabla",
+     [
+      "Herramienta",
+      "Para qué",
+      "Costo"
+     ],
+     [
+      [
+       "**Claude**",
+       "Escribe, edita y programa tareas",
+       "Claude Code requiere plan pago"
+      ],
+      [
+       "**Wispr Flow**",
+       "Convierte tu voz en texto",
+       "Tiene opción gratis"
+      ],
+      [
+       "**Meta AI (Muse)**",
+       "Escoge y le da la vuelta a tus guardados",
+       "Depende de tu país"
+      ],
+      [
+       "**Gemini**",
+       "Hace tus objetos y gráficos",
+       "Tiene opción gratis"
+      ],
+      [
+       "**ManyChat o Chatfuel**",
+       "Responde comentarios por DM",
+       "Revisa su plan"
+      ],
+      [
+       "**Google Calendar**",
+       "Recibe las citas",
+       "Tiene opción gratis"
+      ],
+      [
+       "**Metricool o Meta Business Suite**",
+       "Programa tus publicaciones",
+       "Tienen opción gratis"
+      ]
+     ]
+    ],
+    [
+     "nota",
+     "Los precios y planes cambian. **Revísalos en la página de cada herramienta** antes de pagar."
+    ],
+    [
+     "h2",
+     "Y tres cosas tuyas"
+    ],
+    [
+     "checks",
+     [
+      "Cuenta de Instagram profesional (empresa o creador).",
+      "3 videos o textos tuyos que sí suenen a ti.",
+      "Una oferta clara para la que quieras agendar llamadas."
+     ]
+    ]
+   ],
+   "tile": null
+  },
+  {
+   "type": "texto",
+   "kicker": "La base de todo",
+   "title": "Tu archivo ==cerebro.==",
+   "deck": "Un texto sobre ti que la IA lee antes de escribir una sola línea.",
+   "blocks": [
+    [
+     "p",
+     "Sin este archivo, la IA escribe como todo el mundo. **Hazlo antes del primer sistema.** No lo llenes a solas: deja que te entreviste."
+    ],
+    [
+     "prompt",
+     "Pega esto en Claude",
+     "Entrevístame para escribir cerebro.md. Una pregunta a la vez, máximo 15.\nSi respondo algo vago, pídeme un ejemplo real.\n\nAl final pídeme 3 textos o guiones míos y saca de ahí:\n- las palabras que repito\n- cómo abro y cómo cierro\n- qué nunca diría\n\nEscribe el archivo en frases cortas, con mis palabras, y léemelo."
+    ],
+    [
+     "h2",
+     "Lo que debe quedar adentro"
+    ],
+    [
+     "tabla",
+     [
+      "Sección",
+      "Ejemplo de lo que va"
+     ],
+     [
+      [
+       "Quién te ve",
+       "Qué le duele y cuándo te ve"
+      ],
+      [
+       "Cómo hablas",
+       "Palabras que usas y que nunca usas"
+      ],
+      [
+       "Tus historias",
+       "3 momentos reales que puedas contar"
+      ],
+      [
+       "Lo que funcionó",
+       "Tus mejores publicaciones y por qué"
+      ]
+     ]
+    ],
+    [
+     "nota",
+     "No guardes ahí contraseñas, direcciones ni datos privados de tus clientes."
+    ]
+   ],
+   "tile": "img/o_fichero.jpg"
+  },
+  {
+   "type": "sistema",
+   "kicker": "Sistema 1 de 7 · Jefe de contenido",
+   "title": "Un jefe que ==no duerme.==",
+   "deck": "4 roles en orden: investiga, ordena, escribe y te entrega una sola página.",
+   "tile": "img/o_reloj.jpg",
+   "image": "img/s1.jpg",
+   "pins": [
+    [
+     2,
+     24,
+     "Te necesita"
+    ],
+    [
+     2,
+     50,
+     "Listo"
+    ],
+    [
+     2,
+     66,
+     "Vale la pena saber"
+    ]
+   ],
+   "pasos": [
+    "Ten listo tu **cerebro.md** (página 5).",
+    "En la app de Claude crea una **tarea programada** diaria con este texto.",
+    "Corrige una semana y pídele que **guarde cada corrección**."
+   ],
+   "prompt_title": "Tarea diaria en Claude",
+   "prompt": "Eres mi jefe de contenido. Lee cerebro.md antes de empezar.\n1. Investigador: busca 3 novedades de hoy sobre [tu nicho].\n2. Bibliotecario: revisa mis notas nuevas.\n3. Guionista: escribe 1 reel de 30 segundos.\n4. Entrégame UNA página: Te necesita, Listo, Vale la pena saber.\nNo inventes datos. Lo dudoso va en Te necesita.",
+   "ok": "en 5 minutos sabes qué grabar hoy.",
+   "necesitas": "Necesitas: Claude y tu cerebro.md",
+   "alto": 280
+  },
+  {
+   "type": "sistema",
+   "kicker": "Sistema 2 de 7 · Banco de ideas",
+   "title": "Tus guardados ==sí sirven.==",
+   "deck": "Meta AI escoge los mejores y les da la vuelta. Claude los escribe con tu voz.",
+   "tile": "img/o_camara.jpg",
+   "image": "img/s2.jpg",
+   "pins": [
+    [
+     2,
+     20,
+     "Guardas"
+    ],
+    [
+     31,
+     58,
+     "Se transforma"
+    ],
+    [
+     70,
+     60,
+     "Salen 3 piezas"
+    ]
+   ],
+   "pasos": [
+    "Crea en Instagram una colección **Ideas**.",
+    "Cada semana pásale 10 a Meta AI (link, captura o una frase). Pide los 3 mejores.",
+    "Lleva esos 3 a Claude con este texto."
+   ],
+   "prompt_title": "Pega esto en Claude",
+   "prompt": "Estas son 3 ideas inspiradas en contenido que guardé:\n[pega las 3 ideas]\n\nToma solo la estructura, no copies frases ni imágenes.\nLlévala a mi negocio usando cerebro.md.\nPor cada idea: 1 guion de reel, 1 carrusel y 1 post.",
+   "ok": "nadie reconoce de dónde salió la idea.",
+   "necesitas": "Necesitas: tus guardados, Meta AI y Claude",
+   "alto": 270
+  },
+  {
+   "type": "sistema",
+   "kicker": "Sistema 3 de 7 · Edición de video",
+   "title": "Yo no edito. ==Apruebo.==",
+   "deck": "Dejas el video en una carpeta. Claude propone y tú decides.",
+   "tile": "img/o_claqueta.jpg",
+   "image": "img/s3.jpg",
+   "pins": [
+    [
+     0,
+     36,
+     "Qué se ve"
+    ],
+    [
+     0,
+     90,
+     "En qué segundo"
+    ],
+    [
+     99,
+     2,
+     "Tu aprobación"
+    ]
+   ],
+   "pasos": [
+    "Instala **Claude Code** y crea la carpeta **videos/recursos**.",
+    "Pon tu video en bruto y pega este texto.",
+    "Revisa el storyboard, pide cambios y aprueba."
+   ],
+   "prompt_title": "Pega esto en Claude Code",
+   "prompt": "Edita [video.mp4] para Reels y TikTok.\nAntes de editar muéstrame un storyboard: segundo, lo que digo\ny lo que aparece en pantalla. Espera mi OK.\n- Corta pausas y repeticiones.\n- Subtítulos de 2 a 4 palabras, letra gruesa.\n- Usa las imágenes de la carpeta recursos.\nInstala lo que te falte y pregúntame antes.",
+   "ok": "entiendes el video sin sonido.",
+   "necesitas": "Necesitas: Claude Code y tu video en bruto",
+   "alto": 270
+  },
+  {
+   "type": "sistema",
+   "kicker": "Sistema 4 de 7 · Escribir es opcional",
+   "title": "Habla. No ==escribas.==",
+   "deck": "Cuando hablas das ejemplos y detalles. Eso mejora lo que la IA te devuelve.",
+   "tile": "img/o_microfono.jpg",
+   "image": "img/s4.jpg",
+   "pins": [
+    [
+     18,
+     2,
+     "Dictado"
+    ],
+    [
+     88,
+     2,
+     "Lo instalas"
+    ]
+   ],
+   "pasos": [
+    "Instala **Wispr Flow** y prueba su atajo de dictado.",
+    "Abre Claude y habla 2 minutos sin ordenar nada.",
+    "Pega este texto antes de empezar a hablar."
+   ],
+   "prompt_title": "Pega esto y luego dicta",
+   "prompt": "Te voy a dictar una idea desordenada.\nOrganízala en: idea principal, a quién le sirve, ejemplo real\ny llamada a la acción.\nDespués hazme máximo 3 preguntas sobre lo que falte.\n\nLa idea: [habla aquí]",
+   "ok": "le diste un minuto de voz y el borrador suena a ti.",
+   "necesitas": "Necesitas: Wispr Flow y un micrófono",
+   "alto": 260
+  },
+  {
+   "type": "sistema",
+   "kicker": "Sistema 5 de 7 · Agenda automática",
+   "title": "Tu post ==agenda solo.==",
+   "deck": "Comentan tu palabra, reciben el link por DM y agendan solos.",
+   "tile": "img/o_calendario.jpg",
+   "image": "img/s5.jpg",
+   "pins": [
+    [
+     2,
+     11,
+     "Comentario"
+    ],
+    [
+     37,
+     11,
+     "DM automático"
+    ],
+    [
+     72,
+     11,
+     "Cita agendada"
+    ]
+   ],
+   "pasos": [
+    "En **Google Calendar** crea un horario de citas y copia el link.",
+    "En ManyChat o Chatfuel: si comentan **[PALABRA]**, envía el link.",
+    "Prueba desde otra cuenta antes de publicar."
+   ],
+   "prompt_title": "Pega esto en Claude",
+   "prompt": "Escribe el DM que recibe quien comenta [PALABRA] en mi post\nsobre [tema].\nCorto, cercano y con una sola pregunta antes del botón\npara agendar una llamada de [duración].\nDame 3 versiones.",
+   "ok": "comentas desde otra cuenta y la cita aparece en tu calendario.",
+   "necesitas": "Necesitas: Instagram profesional, un bot y Google Calendar",
+   "alto": 270
+  },
+  {
+   "type": "sistema",
+   "kicker": "Sistema 6 de 7 · Reutilizar",
+   "title": "Un video ==son cinco.==",
+   "deck": "1 reel, 1 carrusel y 3 clips con ganchos distintos. Grabas una sola vez.",
+   "tile": "img/o_carrete.jpg",
+   "image": "img/s6.jpg",
+   "pins": [
+    [
+     2,
+     6,
+     "El reel"
+    ],
+    [
+     41,
+     9,
+     "El carrusel"
+    ],
+    [
+     70,
+     19,
+     "Los clips"
+    ]
+   ],
+   "pasos": [
+    "Pásale a Claude la **transcripción** de tu reel.",
+    "Aprueba el carrusel y los 3 clips, uno por uno.",
+    "Prográmalos con al menos un día entre clips."
+   ],
+   "prompt_title": "Pega esto en Claude",
+   "prompt": "Esta es la transcripción de mi reel: [pegar]\nConviértela en:\n1. Un carrusel de 7 láminas con portada que frene el scroll.\n2. Tres clips: segundo de inicio y fin, y un gancho NUEVO.\nCada pieza se entiende sola. No inventes datos.",
+   "ok": "cada pieza funciona sin haber visto las otras.",
+   "necesitas": "Necesitas: tu transcripción y un programador",
+   "alto": 270
+  },
+  {
+   "type": "sistema",
+   "kicker": "Sistema 7 de 7 · Estilo gráfico",
+   "title": "Un set que ==es tuyo.==",
+   "deck": "Objetos con la misma luz y los mismos colores. Te reconocen antes de ver tu cara.",
+   "tile": "img/o_paleta.jpg",
+   "image": "img/s7.jpg",
+   "pins": [
+    [
+     2,
+     6,
+     "Tu video"
+    ],
+    [
+     44,
+     6,
+     "Tu set de objetos"
+    ]
+   ],
+   "pasos": [
+    "Elige un estilo y no lo cambies.",
+    "Pide los 9 objetos en una sola imagen, sobre fondo liso.",
+    "Guarda cada uno en **recursos** y úsalos al editar."
+   ],
+   "prompt_title": "Pega esto en Gemini",
+   "prompt": "Crea una cuadrícula de 9 objetos sobre [tu tema]:\n[objeto 1], [objeto 2], [objeto 3]...\nEstilo: fotografía vintage realista, misma luz y paleta.\nFondo liso de un solo color, objetos separados, sin texto.",
+   "ok": "los 9 parecen de la misma familia.",
+   "necesitas": "Necesitas: Gemini",
+   "alto": 270
+  },
+  {
+   "type": "texto",
+   "kicker": "Cuando algo falla",
+   "title": "Se va a ==romper.==",
+   "deck": "Es normal. Estos son los tropiezos más probables y qué decir.",
+   "blocks": [
+    [
+     "tabla",
+     [
+      "Lo que pasa",
+      "Qué hacer"
+     ],
+     [
+      [
+       "Claude dice que terminó y no es así",
+       "“Muéstrame el resultado funcionando.”"
+      ],
+      [
+       "El guion no suena a ti",
+       "Agrega 3 textos tuyos a cerebro.md."
+      ],
+      [
+       "Los subtítulos traen errores",
+       "Dale una lista con tus nombres y marcas."
+      ],
+      [
+       "La tarea de la mañana no corrió",
+       "Revisa que el equipo estuviera encendido y la app abierta."
+      ],
+      [
+       "El DM no llega",
+       "Revisa los permisos de mensajes y prueba con otra cuenta."
+      ],
+      [
+       "Las citas caen a mala hora",
+       "Revisa zona horaria y disponibilidad."
+      ],
+      [
+       "Los objetos salen con fondo",
+       "Pide fondo liso y quítalo en Canva."
+      ],
+      [
+       "Un cambio dañó lo que servía",
+       "“Vuelve a la versión anterior que funcionaba.”"
+      ]
+     ]
+    ],
+    [
+     "prompt",
+     "Pega esto cuando algo falle",
+     "Algo falló: [qué hice, qué esperaba y qué pasó].\nNo cambies nada todavía. Encuentra la causa y explícamela\nen 3 frases simples. Luego haz el arreglo más pequeño posible\ny pruébalo repitiendo lo que yo hice."
+    ]
+   ],
+   "tile": "img/o_lupa.jpg"
+  },
+  {
+   "type": "texto",
+   "kicker": "Plan de acción",
+   "title": "Tus ==7 semanas.==",
+   "deck": "Una casilla por semana. No pases a la siguiente sin marcar la anterior.",
+   "blocks": [
+    [
+     "checks",
+     [
+      "**Semana 1.** Dicté mi primera idea y armé mi cerebro.md.",
+      "**Semana 2.** Aprobé un storyboard y publiqué el video.",
+      "**Semana 3.** Saqué 5 piezas de un solo video.",
+      "**Semana 4.** Alguien comentó la palabra y agendó.",
+      "**Semana 5.** Recibí mi primer resumen de la mañana.",
+      "**Semana 6.** Convertí 3 guardados en piezas mías.",
+      "**Semana 7.** Tengo mi set de objetos en recursos."
+     ]
+    ],
+    [
+     "h2",
+     "Una regla"
+    ],
+    [
+     "p",
+     "Nada se publica, se envía ni se borra **sin que tú lo apruebes**. La IA hace el trabajo pesado; el criterio es tuyo."
+    ],
+    [
+     "nota",
+     "Los textos para pegar son un **punto de partida**. Cada respuesta de la IA cambia: revisa, corrige y guarda tu versión."
+    ],
+    [
+     "h2",
+     "Mide lo que importa"
+    ],
+    [
+     "tabla",
+     [
+      "Mira esto",
+      "Te dice"
+     ],
+     [
+      [
+       "Citas agendadas por publicación",
+       "Qué contenido vende"
+      ],
+      [
+       "Guardados y compartidos",
+       "Qué repetir con otro ángulo"
+      ],
+      [
+       "Horas que te ahorraste",
+       "Qué sistema montar mejor"
+      ]
+     ]
+    ]
+   ],
+   "tile": null
+  },
+  {
+   "type": "final",
+   "image": "mapa-visibilidad.jpg",
+   "title": "¿Publicas y nadie te ve?",
+   "title2": "Te doy el mapa.",
+   "text": "Ya tienes los sistemas. Ahora falta que **te vean las personas correctas**. El **Mapa de Visibilidad** es el paso a paso para que tu negocio aparezca en Instagram y TikTok en 7 días.",
+   "bullets": [
+    "✓ Un **perfil que se entiende** en 3 segundos",
+    "✓ **Aparecer** cuando buscan lo que vendes",
+    "✓ **Historias** que generan confianza",
+    "✓ **Videos que llegan** a gente que no te sigue",
+    "✓ Un **plan claro** para cada día"
+   ],
+   "price": "$9 USD",
+   "price_note": "Pago único",
+   "button": "Quiero el Mapa por $9 →",
+   "link": "https://app.wemany.com/pay/7fQOVcr80jQneTBD",
+   "note": "Toca el botón para comprarlo"
+  }
+ ]
+}

@@ -103,3 +103,12 @@ Marcado en textos: `==palabras==` → serif cursiva naranja (una por titular, al
 - Paleta: fondo #0C0908 (portada) / #0A0A0A (negro) / #FAF7F2 (claro); naranja #FF7A1A (botones), #FF7F24–#FF8A33 (cursivas), #FFB27A (detalles). Nada de rosa ni morado.
 - Si el contenido es adaptado de otro creador, deja el crédito en `footer.credit`.
 - **Cierra siempre con una página `final`** y nada más en ella: un solo botón, sin `footer` ni `cta` en la hoja anterior. Antes de escribirla, lee la página del `link` (curl) para que la oferta, el precio y las fechas coincidan con lo que la persona va a encontrar. Si las fechas ya pasaron, quítalas y avísale a Jhei para que confirme la oferta vigente.
+
+## Formato "guía" (premium, páginas fijas 720x1100)
+
+Para regalos de "paso a paso" o sistemas: `python3 scripts/build_guia.py guia.json salida.pdf`.
+
+- Estructura: portada, "empieza aquí" (la persona le pasa el PDF a Claude), orden de montaje, requisitos, archivo cerebro, una página por sistema, errores comunes, plan y venta.
+- Cada página de sistema repite la misma plantilla: título corto, una frase, captura con números, 3 pasos, texto para pegar, "Está bien hecho cuando" y "Necesitas".
+- Un solo mundo visual por guía: una franja de objetos en todas las páginas y un objeto por sistema (imágenes generadas, fondo oscuro plano, JPEG < 200 KB). Ejemplo completo: `kits/17-siete-sistemas-con-ia/img/armar_guia.py` y `preparar_arte.py`.
+- No inventes capturas ni digas que un prompt está probado si no lo está.

@@ -14,4 +14,4 @@ Comenta SOCIAL y te los envío.
 
 ## Respuesta automática (DM)
 
-Aquí están los 7 sistemas. No los montes todos hoy: empieza por el 04 (escribir con la voz), que es el más rápido de activar.
+Aquí va la guía de los 7 sistemas. No la leas de corrido: guarda el PDF, pásaselo a Claude (página 2) y monta uno por semana.
